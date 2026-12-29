@@ -332,7 +332,8 @@
             "title": "Astronaut Galaxy Star Projector  Nebula Night Light with Remote, Tim",
             "price": "$39.99",
             "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85",
-            "fallback_asset": "snibzy-prod-004.jpeg"
+            "fallback_asset": "snibzy-prod-004.jpeg",
+            "product_handle": "galaxy-star-projector"
           }
         },
         "preview_prod_012": {
@@ -342,7 +343,8 @@
             "title": "Electric Air Duster Cordless Turbo Fan - Rechargeable Compressed Air",
             "price": "$34.99",
             "image_url": "https://m.media-amazon.com/images/I/715gJgPXp+L._AC_SL1500_.jpg",
-            "fallback_asset": "snibzy-prod-012.jpeg"
+            "fallback_asset": "snibzy-prod-012.jpeg",
+            "product_handle": "cordless-turbo-electric-air-duster"
           }
         },
         "preview_prod_026": {
@@ -352,7 +354,8 @@
             "title": "Mini Bluetooth Label Printer  Inkless Thermal Label Maker for Home, ",
             "price": "$39.99",
             "image_url": "https://www.dropified.com/wp-content/uploads/2026/12/dropified-finder-20261202-thermal-printer-200623.webp",
-            "fallback_asset": "snibzy-prod-026.jpeg"
+            "fallback_asset": "snibzy-prod-026.jpeg",
+            "product_handle": "mini-bluetooth-label-printer"
           }
         },
         "preview_prod_033": {
@@ -362,7 +365,8 @@
             "title": "Motion Sensor Cabinet Lights 3-Pack  Rechargeable Wireless LED Under",
             "price": "$24.99",
             "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S5e8848c772a94d8e8c6d256f05f5c30fU.png_640x640.png",
-            "fallback_asset": "snibzy-prod-033.jpeg"
+            "fallback_asset": "snibzy-prod-033.jpeg",
+            "product_handle": "motion-sensor-cabinet-lights"
           }
         },
         "preview_prod_003": {
@@ -372,7 +376,8 @@
             "title": "4-in-1 Vegetable Chopper Dicer with Container - Slice, Dice & Spiral",
             "price": "$29.99",
             "image_url": "https://cooksmartpicks.com/wp-content/uploads/2026/11/viral-tiktok-kitchen-gadgets-uk-europe-1-fullstar-vegetable-chopper.webp",
-            "fallback_asset": "snibzy-prod-003.jpeg"
+            "fallback_asset": "snibzy-prod-003.jpeg",
+            "product_handle": "4-in-1-press-down-vegetable-chopper-dicer-with-container"
           }
         },
         "preview_prod_038": {
@@ -382,7 +387,8 @@
             "title": "Cordless Handheld Vacuum Sealer with Reusable Bags - Keep Meal Prep ",
             "price": "$27.99",
             "image_url": "https://cooksmartpicks.com/wp-content/uploads/2026/11/viral-tiktok-kitchen-gadgets-uk-europe-4-cordless-handheld-vacuum-sealer.webp",
-            "fallback_asset": "snibzy-prod-038.jpeg"
+            "fallback_asset": "snibzy-prod-038.jpeg",
+            "product_handle": "cordless-handheld-vacuum-sealer-with-reusable-bags"
           }
         },
         "preview_prod_055": {
@@ -392,7 +398,8 @@
             "title": "Automatic Pan Stirrer Rechargeable - Hands-Free Self Stirring for So",
             "price": "$29.99",
             "image_url": "https://images.uncommongoods.com/images/items/49100/49101_1_640px.jpg",
-            "fallback_asset": "snibzy-prod-055.jpeg"
+            "fallback_asset": "snibzy-prod-055.jpeg",
+            "product_handle": "rechargeable-automatic-pan-stirrer"
           }
         },
         "preview_prod_066": {
@@ -402,7 +409,8 @@
             "title": "2-in-1 Meat Tenderizer & Marinade Injector - 30 Stainless Needles, 9",
             "price": "$34.99",
             "image_url": "https://flilive.com/cdn/shop/files/102529694036918273.webp?v=1797066422&width=500",
-            "fallback_asset": "snibzy-prod-066.jpeg"
+            "fallback_asset": "snibzy-prod-066.jpeg",
+            "product_handle": "2-in-1-meat-tenderizer-marinade-injector"
           }
         },
         "preview_prod_006": {
@@ -412,7 +420,8 @@
             "title": "Interactive Slow Feeder Dog Bowl with Rolling Ball  Anti-Gulp Puzzle",
             "price": "$19.99",
             "image_url": "https://rapidtok.com/product-image/1732025694346645984",
-            "fallback_asset": "snibzy-prod-006.jpeg"
+            "fallback_asset": "snibzy-prod-006.jpeg",
+            "product_handle": "interactive-slow-feeder-dog-bowl-rolling-ball"
           }
         },
         "preview_prod_008": {
@@ -422,7 +431,8 @@
             "title": "Reusable Electrostatic Pet Hair Remover Glove 2-Pack  Lifts Dog & Ca",
             "price": "$19.99",
             "image_url": "https://m.media-amazon.com/images/I/81j4aITGXnL._AC_SL1500_.jpg",
-            "fallback_asset": "snibzy-prod-008.jpeg"
+            "fallback_asset": "snibzy-prod-008.jpeg",
+            "product_handle": "electrostatic-pet-hair-remover-glove-2-pack"
           }
         },
         "preview_prod_010": {
@@ -432,7 +442,8 @@
             "title": "Reusable Pet Hair Remover Roller for Couch, Carpet and Car Seats - N",
             "price": "$19.99",
             "image_url": "https://m.media-amazon.com/images/I/413sBkqs+HL.jpg",
-            "fallback_asset": "snibzy-prod-010.jpeg"
+            "fallback_asset": "snibzy-prod-010.jpeg",
+            "product_handle": "reusable-pet-hair-remover-roller-furniture"
           }
         },
         "preview_prod_018": {
@@ -442,7 +453,8 @@
             "title": "Rechargeable Flapping Bird Cat Toy  Touch-Activated Interactive Chir",
             "price": "$24.99",
             "image_url": "https://cdn.shopify.com/s/files/1/0642/7200/7239/files/Hdfc6c0ea3a324978a2e5722254f5b9a9j.png",
-            "fallback_asset": "snibzy-prod-018.jpeg"
+            "fallback_asset": "snibzy-prod-018.jpeg",
+            "product_handle": "rechargeable-flapping-bird-cat-toy"
           }
         }
       },
@@ -489,7 +501,8 @@
             "title": "Cordless Car Vacuum Cleaner  Powerful Handheld Mini Vacuum for Ca",
             "price": "$34.99",
             "image_url": "https://www.dropified.com/wp-content/uploads/2026/12/dropified-finder-20261202-car-vacuum.webp",
-            "fallback_asset": "snibzy-prod-001.jpeg"
+            "fallback_asset": "snibzy-prod-001.jpeg",
+            "product_handle": "cordless-car-vacuum"
           }
         },
         "preview_prod_002": {
@@ -498,7 +511,8 @@
             "title": "Compression Packing Cubes 6-Piece Set - Space-Saving Travel Organ",
             "price": "$29.99",
             "image_url": "https://img.hqfulfillment.com/uploads/images/20260630/8430384a6a5dd57336b63703d3e5c97d.png",
-            "fallback_asset": "snibzy-prod-002.jpeg"
+            "fallback_asset": "snibzy-prod-002.jpeg",
+            "product_handle": "compression-packing-cubes-6-piece-set-space-saving-travel-organizer-ba"
           }
         },
         "preview_prod_003": {
@@ -507,7 +521,8 @@
             "title": "4-in-1 Vegetable Chopper Dicer with Container - Slice, Dice & Spi",
             "price": "$29.99",
             "image_url": "https://cooksmartpicks.com/wp-content/uploads/2026/11/viral-tiktok-kitchen-gadgets-uk-europe-1-fullstar-vegetable-chopper.webp",
-            "fallback_asset": "snibzy-prod-003.jpeg"
+            "fallback_asset": "snibzy-prod-003.jpeg",
+            "product_handle": "4-in-1-press-down-vegetable-chopper-dicer-with-container"
           }
         },
         "preview_prod_004": {
@@ -516,7 +531,8 @@
             "title": "Astronaut Galaxy Star Projector  Nebula Night Light with Remote, ",
             "price": "$39.99",
             "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85",
-            "fallback_asset": "snibzy-prod-004.jpeg"
+            "fallback_asset": "snibzy-prod-004.jpeg",
+            "product_handle": "galaxy-star-projector"
           }
         },
         "preview_prod_005": {
@@ -525,7 +541,8 @@
             "title": "Portable Tire Inflator Air Compressor  Cordless 150 PSI Pump with",
             "price": "$49.99",
             "image_url": "https://www.dropified.com/wp-content/uploads/2026/11/dropified-product-us-tire-inflator.webp",
-            "fallback_asset": "snibzy-prod-005.jpeg"
+            "fallback_asset": "snibzy-prod-005.jpeg",
+            "product_handle": "portable-tire-inflator"
           }
         },
         "preview_prod_006": {
@@ -534,7 +551,8 @@
             "title": "Interactive Slow Feeder Dog Bowl with Rolling Ball  Anti-Gulp Puz",
             "price": "$19.99",
             "image_url": "https://rapidtok.com/product-image/1732025694346645984",
-            "fallback_asset": "snibzy-prod-006.jpeg"
+            "fallback_asset": "snibzy-prod-006.jpeg",
+            "product_handle": "interactive-slow-feeder-dog-bowl-rolling-ball"
           }
         }
       },
