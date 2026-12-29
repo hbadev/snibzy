@@ -702,6 +702,341 @@
         "preview_prod_005",
         "preview_prod_006"
       ]
+    },
+    "popular_picks": {
+      "type": "snibzy-popular-picks",
+      "settings": {
+        "eyebrow": "SHOP SMART",
+        "heading_first": "Our",
+        "heading_highlight": "Popular Picks",
+        "subheading": "Discover our most loved products, handpicked for you.",
+        "product_badge": "POPULAR PICK",
+        "initial_cards": 16,
+        "more_label": "Show More Products"
+      },
+      "blocks": {
+        "category_01": {
+          "type": "category",
+          "settings": {
+            "title": "All Products",
+            "collection_handle": "all",
+            "icon": "star"
+          }
+        },
+        "category_02": {
+          "type": "category",
+          "settings": {
+            "title": "Home & Kitchen",
+            "collection_handle": "home-kitchen",
+            "icon": "home"
+          }
+        },
+        "category_03": {
+          "type": "category",
+          "settings": {
+            "title": "Smart Gadgets & Tech",
+            "collection_handle": "smart-gadgets-tech",
+            "icon": "device"
+          }
+        },
+        "category_04": {
+          "type": "category",
+          "settings": {
+            "title": "Outdoor & Travel",
+            "collection_handle": "outdoor-travel",
+            "icon": "travel"
+          }
+        },
+        "category_05": {
+          "type": "category",
+          "settings": {
+            "title": "Pet Supplies",
+            "collection_handle": "pet-supplies",
+            "icon": "pet"
+          }
+        },
+        "category_06": {
+          "type": "category",
+          "settings": {
+            "title": "Beauty & Personal Care",
+            "collection_handle": "beauty-personal-care",
+            "icon": "beauty"
+          }
+        },
+        "category_07": {
+          "type": "category",
+          "settings": {
+            "title": "Car Accessories",
+            "collection_handle": "car-accessories",
+            "icon": "car"
+          }
+        },
+        "category_08": {
+          "type": "category",
+          "settings": {
+            "title": "Cleaning & Organization",
+            "collection_handle": "cleaning-organization",
+            "icon": "cleaning"
+          }
+        },
+        "category_09": {
+          "type": "category",
+          "settings": {
+            "title": "Eco-Friendly Everyday",
+            "collection_handle": "eco-friendly-everyday",
+            "icon": "eco"
+          }
+        },
+        "category_10": {
+          "type": "category",
+          "settings": {
+            "title": "Fitness & Wellness",
+            "collection_handle": "fitness-wellness",
+            "icon": "fitness"
+          }
+        },
+        "category_11": {
+          "type": "category",
+          "settings": {
+            "title": "Baby & Kids",
+            "collection_handle": "baby-kids",
+            "icon": "family"
+          }
+        },
+        "product_01": {
+          "type": "product",
+          "settings": {
+            "category": "Car Accessories",
+            "product_handle": "cordless-car-vacuum",
+            "title": "Cordless Car Vacuum Cleaner  Powerful Handheld Mini Vacuum for Car Interior, Home & Office",
+            "price": "$34.99",
+            "image_asset": "snibzy-prod-001.jpeg"
+          }
+        },
+        "product_02": {
+          "type": "product",
+          "settings": {
+            "category": "Outdoor & Travel",
+            "product_handle": "compression-packing-cubes-6-piece-set-space-saving-travel-organizer-ba",
+            "title": "Compression Packing Cubes 6-Piece Set - Space-Saving Travel Organizer Bags for Carry-On Luggage",
+            "price": "$29.99",
+            "image_asset": "snibzy-prod-002.jpeg"
+          }
+        },
+        "product_03": {
+          "type": "product",
+          "settings": {
+            "category": "Home & Kitchen",
+            "product_handle": "4-in-1-press-down-vegetable-chopper-dicer-with-container",
+            "title": "4-in-1 Vegetable Chopper Dicer with Container - Slice, Dice & Spiralize in Seconds for Meal Prep",
+            "price": "$29.99",
+            "image_asset": "snibzy-prod-003.jpeg"
+          }
+        },
+        "product_04": {
+          "type": "product",
+          "settings": {
+            "category": "Car Accessories",
+            "product_handle": "portable-tire-inflator",
+            "title": "Portable Tire Inflator Air Compressor  Cordless 150 PSI Pump with Digital Gauge & LED Light",
+            "price": "$49.99",
+            "image_asset": "snibzy-prod-005.jpeg"
+          }
+        },
+        "product_05": {
+          "type": "product",
+          "settings": {
+            "category": "Pet Supplies",
+            "product_handle": "interactive-slow-feeder-dog-bowl-rolling-ball",
+            "title": "Interactive Slow Feeder Dog Bowl with Rolling Ball  Anti-Gulp Puzzle Feeder for Fast Eaters",
+            "price": "$19.99",
+            "image_asset": "snibzy-prod-006.jpeg"
+          }
+        },
+        "product_06": {
+          "type": "product",
+          "settings": {
+            "category": "Outdoor & Travel",
+            "product_handle": "travel-vacuum-storage-bags-with-rechargeable-electric-pump-space-savin",
+            "title": "Travel Vacuum Storage Bags with Rechargeable Electric Pump - Space-Saving Compression Bags for Luggage",
+            "price": "$29.99",
+            "image_asset": "snibzy-prod-007.jpeg"
+          }
+        },
+        "product_07": {
+          "type": "product",
+          "settings": {
+            "category": "Pet Supplies",
+            "product_handle": "electrostatic-pet-hair-remover-glove-2-pack",
+            "title": "Reusable Electrostatic Pet Hair Remover Glove 2-Pack  Lifts Dog & Cat Fur from Sofas, Beds and Car Seats",
+            "price": "$19.99",
+            "image_asset": "snibzy-prod-008.jpeg"
+          }
+        },
+        "product_08": {
+          "type": "product",
+          "settings": {
+            "category": "Baby & Kids",
+            "product_handle": "portable-baby-white-noise-machine-rechargeable",
+            "title": "Portable Baby White Noise Machine - Rechargeable Sound Soother with Timer for Nursery and Travel",
+            "price": "$24.99",
+            "image_asset": "snibzy-prod-009.jpeg"
+          }
+        },
+        "product_09": {
+          "type": "product",
+          "settings": {
+            "category": "Pet Supplies",
+            "product_handle": "reusable-pet-hair-remover-roller-furniture",
+            "title": "Reusable Pet Hair Remover Roller for Couch, Carpet and Car Seats - No Refills Needed",
+            "price": "$19.99",
+            "image_asset": "snibzy-prod-010.jpeg"
+          }
+        },
+        "product_10": {
+          "type": "product",
+          "settings": {
+            "category": "Beauty & Personal Care",
+            "product_handle": "contoured-facial-massage-brush",
+            "title": "Facial Massage Brush - Contoured Soft-Bristle Brush for Morning Skincare Routine",
+            "price": "$14.99",
+            "image_asset": "snibzy-prod-011.jpeg"
+          }
+        },
+        "product_11": {
+          "type": "product",
+          "settings": {
+            "category": "Smart Gadgets & Tech",
+            "product_handle": "cordless-turbo-electric-air-duster",
+            "title": "Electric Air Duster Cordless Turbo Fan - Rechargeable Compressed Air Blower for Keyboard, PC and Car",
+            "price": "$34.99",
+            "image_asset": "snibzy-prod-012.jpeg"
+          }
+        },
+        "product_12": {
+          "type": "product",
+          "settings": {
+            "category": "Outdoor & Travel",
+            "product_handle": "foldable-portable-mini-washing-machine-8l-travel-laundry",
+            "title": "Foldable Portable Mini Washing Machine 8L - Travel Laundry Washer for Socks, Underwear & Baby Clothes, Dorm & Apartment",
+            "price": "$49.99",
+            "image_asset": "snibzy-prod-013.jpeg"
+          }
+        },
+        "product_13": {
+          "type": "product",
+          "settings": {
+            "category": "Outdoor & Travel",
+            "product_handle": "inflatable-solar-camping-lantern-usb-c-rechargeable-collapsible-waterp",
+            "title": "Inflatable Solar Camping Lantern USB-C Rechargeable - Collapsible Waterproof LED Light for Tent and Emergency",
+            "price": "$32.99",
+            "image_asset": "snibzy-prod-014.jpeg"
+          }
+        },
+        "product_14": {
+          "type": "product",
+          "settings": {
+            "category": "Baby & Kids",
+            "product_handle": "led-acrylic-drawing-board-kids-neon-markers",
+            "title": "LED Acrylic Drawing Board for Kids  Light-Up Doodle Board with Neon Markers, Stand and USB Cable",
+            "price": "$24.99",
+            "image_asset": "snibzy-prod-015.jpeg"
+          }
+        },
+        "product_15": {
+          "type": "product",
+          "settings": {
+            "category": "Baby & Kids",
+            "product_handle": "musical-crawling-crab-toy-toddlers",
+            "title": "Musical Crawling Crab Toy  Interactive Sensory Plush with Songs and Repeat Sounds for Toddlers",
+            "price": "$24.99",
+            "image_asset": "snibzy-prod-016.jpeg"
+          }
+        },
+        "product_16": {
+          "type": "product",
+          "settings": {
+            "category": "Car Accessories",
+            "product_handle": "polarized-sun-visor-extender",
+            "title": "Polarized Car Sun Visor Extender  Anti-Glare Day & Night Panel for Safer, Clearer Driving",
+            "price": "$24.99",
+            "image_asset": "snibzy-prod-017.jpeg"
+          }
+        },
+        "product_17": {
+          "type": "product",
+          "settings": {
+            "category": "Pet Supplies",
+            "product_handle": "rechargeable-flapping-bird-cat-toy",
+            "title": "Rechargeable Flapping Bird Cat Toy  Touch-Activated Interactive Chirping Toy for Indoor Cats",
+            "price": "$24.99",
+            "image_asset": "snibzy-prod-018.jpeg"
+          }
+        },
+        "product_18": {
+          "type": "product",
+          "settings": {
+            "category": "Pet Supplies",
+            "product_handle": "ultra-quiet-cat-water-fountain-2-1l",
+            "title": "Ultra-Quiet Cat Water Fountain 2.1L  Automatic Pet Drinking Fountain with Replaceable Filter",
+            "price": "$39.99",
+            "image_asset": "snibzy-prod-019.jpeg"
+          }
+        },
+        "product_19": {
+          "type": "product",
+          "settings": {
+            "category": "Pet Supplies",
+            "product_handle": "3-in-1-pet-cool-mist-brush-deshedding",
+            "title": "3-in-1 Pet Cool-Mist Brush  Mist Deshedding Comb for Cats & Dogs with One-Touch Hair Release",
+            "price": "$19.99",
+            "image_asset": "snibzy-prod-020.jpeg"
+          }
+        },
+        "product_20": {
+          "type": "product",
+          "settings": {
+            "category": "Outdoor & Travel",
+            "product_handle": "mini-electric-air-pump-rechargeable-camping-light",
+            "title": "Mini Electric Air Pump Rechargeable 3-in-1 - Inflate & Deflate Air Mattress, Pool Floats and Vacuum Bags with LED Camping Light",
+            "price": "$39.99",
+            "image_asset": "snibzy-prod-021.jpeg"
+          }
+        }
+      },
+      "block_order": [
+        "category_01",
+        "category_02",
+        "category_03",
+        "category_04",
+        "category_05",
+        "category_06",
+        "category_07",
+        "category_08",
+        "category_09",
+        "category_10",
+        "category_11",
+        "product_01",
+        "product_02",
+        "product_03",
+        "product_04",
+        "product_05",
+        "product_06",
+        "product_07",
+        "product_08",
+        "product_09",
+        "product_10",
+        "product_11",
+        "product_12",
+        "product_13",
+        "product_14",
+        "product_15",
+        "product_16",
+        "product_17",
+        "product_18",
+        "product_19",
+        "product_20"
+      ]
     }
   },
   "order": [
@@ -711,6 +1046,7 @@
     "categories",
     "mosaic",
     "tabs",
+    "popular_picks",
     "editorial",
     "featured_find",
     "solutions",
