@@ -1,4 +1,17 @@
 <style>
+/* Larger, fully-visible gallery thumbnails. */
+.sn-page-product__gallery{grid-template-columns:88px minmax(0,1fr);gap:14px;overflow:visible}
+.sn-page-product__thumbs{overflow:visible;padding:2px}
+.sn-page-product__thumb{width:88px;height:88px;flex:0 0 auto;border-radius:16px}
+.sn-page-product__thumb img{object-fit:contain;padding:6px;box-sizing:border-box}
+.sn-page-product__image>img{padding:clamp(10px,1.6vw,22px)}
+@media(max-width:760px){
+  .sn-page-product__gallery{grid-template-columns:minmax(0,1fr)}
+  .sn-page-product__thumbs{flex-direction:row;overflow-x:auto;padding:4px 2px}
+  .sn-page-product__thumb{width:72px;height:72px;min-width:72px}
+}
+</style>
+<style>
 /* Product page polish: balanced columns, whole image at a sensible size. */
 .sn-page-product{width:min(1600px,calc(100% - clamp(24px,3vw,56px)));max-width:1600px;padding:0}
 .sn-page-product__card{grid-template-columns:minmax(0,.88fr) minmax(0,1.12fr);gap:clamp(20px,3vw,44px);padding:clamp(16px,2vw,28px);align-items:center}
