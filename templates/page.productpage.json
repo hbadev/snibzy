@@ -1,12 +1,236 @@
 {
   "sections": {
-    "showcase": { "type": "snibzy-page-product", "settings": {"heading":"Astronaut Galaxy Star Projector"} },
-    "promise": { "type": "snibzy-trust-strip", "blocks": { "shipping": { "type": "promise", "settings": { "icon": "↗", "title": "Free shipping", "caption": "Across the USA" } }, "secure": { "type": "promise", "settings": { "icon": "◇", "title": "Secure payments", "caption": "100% protected" } }, "support": { "type": "promise", "settings": { "icon": "♡", "title": "Easy support", "caption": "Here to help" } }, "returns": { "type": "promise", "settings": { "icon": "↻", "title": "30-day returns", "caption": "Hassle-free" } } }, "block_order": ["shipping", "secure", "support", "returns"], "settings": { "style": "dark" } },
-    "story": { "type": "snibzy-product-story", "settings": {"image_url":"https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85"} },
-    "features": { "type": "snibzy-feature-tiles", "blocks": { "colors": { "type": "feature", "settings": { "icon": "◉", "title": "16 Colors", "caption": "Nebula effects" } }, "remote": { "type": "feature", "settings": { "icon": "▣", "title": "Remote Control", "caption": "Easy timer settings" } }, "rotation": { "type": "feature", "settings": { "icon": "↻", "title": "360° Rotation", "caption": "Projection anywhere" } }, "usb": { "type": "feature", "settings": { "icon": "⌁", "title": "USB Powered", "caption": "Energy conscious" } } }, "block_order": ["colors", "remote", "rotation", "usb"], "settings": {} },
-    "reviews": { "type": "snibzy-review-panel", "blocks": { "reviewone": { "type": "review", "settings": { "quote": "Absolutely love it. My kids can't get enough of it.", "name": "Sarah M." } }, "reviewtwo": { "type": "review", "settings": { "quote": "So relaxing and beautiful. Highly recommended!", "name": "David K." } }, "reviewthree": { "type": "review", "settings": { "quote": "Perfect for bedtime. Such a lovely touch.", "name": "Lisa T." } } }, "block_order": ["reviewone", "reviewtwo", "reviewthree"], "settings": {} },
-    "related": { "type": "snibzy-related-products", "settings": {} },
-    "newsletter": { "type": "snibzy-newsletter-panel", "settings": { "heading": "Stay in the loop.", "caption": "Good finds, new arrivals and a little something for your inbox." } }
+    "showcase": {
+      "type": "snibzy-page-product",
+      "settings": {
+        "heading": "Astronaut Galaxy Star Projector"
+      }
+    },
+    "promise": {
+      "type": "snibzy-trust-strip",
+      "blocks": {
+        "shipping": {
+          "type": "promise",
+          "settings": {
+            "icon": "local_shipping",
+            "title": "Free shipping",
+            "caption": "Across the USA"
+          }
+        },
+        "secure": {
+          "type": "promise",
+          "settings": {
+            "icon": "shield",
+            "title": "Secure payments",
+            "caption": "100% protected"
+          }
+        },
+        "support": {
+          "type": "promise",
+          "settings": {
+            "icon": "support_agent",
+            "title": "Easy support",
+            "caption": "Here to help"
+          }
+        },
+        "returns": {
+          "type": "promise",
+          "settings": {
+            "icon": "published_with_changes",
+            "title": "30-day returns",
+            "caption": "Hassle-free"
+          }
+        }
+      },
+      "block_order": [
+        "shipping",
+        "secure",
+        "support",
+        "returns"
+      ],
+      "settings": {
+        "style": "dark"
+      }
+    },
+    "story": {
+      "type": "snibzy-product-story",
+      "settings": {
+        "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85"
+      }
+    },
+    "features": {
+      "type": "snibzy-feature-tiles",
+      "blocks": {
+        "colors": {
+          "type": "feature",
+          "settings": {
+            "icon": "palette",
+            "title": "16 Colors",
+            "caption": "Nebula effects"
+          }
+        },
+        "remote": {
+          "type": "feature",
+          "settings": {
+            "icon": "remote",
+            "title": "Remote Control",
+            "caption": "Easy timer settings"
+          }
+        },
+        "rotation": {
+          "type": "feature",
+          "settings": {
+            "icon": "rotation",
+            "title": "360° Rotation",
+            "caption": "Projection anywhere"
+          }
+        },
+        "usb": {
+          "type": "feature",
+          "settings": {
+            "icon": "usb",
+            "title": "USB Powered",
+            "caption": "Energy conscious"
+          }
+        }
+      },
+      "block_order": [
+        "colors",
+        "remote",
+        "rotation",
+        "usb"
+      ],
+      "settings": {}
+    },
+    "reviews": {
+      "type": "snibzy-review-panel",
+      "blocks": {
+        "reviewone": {
+          "type": "review",
+          "settings": {
+            "quote": "Absolutely love it. My kids can't get enough of it.",
+            "name": "Sarah M."
+          }
+        },
+        "reviewtwo": {
+          "type": "review",
+          "settings": {
+            "quote": "So relaxing and beautiful. Highly recommended!",
+            "name": "David K."
+          }
+        },
+        "reviewthree": {
+          "type": "review",
+          "settings": {
+            "quote": "Perfect for bedtime. Such a lovely touch.",
+            "name": "Lisa T."
+          }
+        }
+      },
+      "block_order": [
+        "reviewone",
+        "reviewtwo",
+        "reviewthree"
+      ],
+      "settings": {}
+    },
+    "related": {
+      "type": "snibzy-related-products",
+      "settings": {}
+    },
+    "newsletter": {
+      "type": "snibzy-newsletter-panel",
+      "settings": {
+        "heading": "Stay in the loop.",
+        "caption": "Good finds, new arrivals and a little something for your inbox."
+      }
+    },
+    "chrome": {
+      "type": "snibzy-home-chrome",
+      "blocks": {
+        "announcement_one": {
+          "type": "announcement",
+          "settings": {
+            "icon": "local_shipping",
+            "text": "GOOD FINDS. BETTER EVERYDAY."
+          }
+        },
+        "announcement_two": {
+          "type": "announcement",
+          "settings": {
+            "icon": "local_shipping",
+            "text": "FREE SHIPPING ON ALL ORDERS (USA)"
+          }
+        },
+        "announcement_three": {
+          "type": "announcement",
+          "settings": {
+            "icon": "star",
+            "text": "SHOP SMART. LIVE BETTER."
+          }
+        },
+        "nav_home": {
+          "type": "nav",
+          "settings": {
+            "title": "Home & Living",
+            "collection_handle": "home-kitchen"
+          }
+        },
+        "nav_tech": {
+          "type": "nav",
+          "settings": {
+            "title": "Tech",
+            "collection_handle": "smart-gadgets-tech"
+          }
+        },
+        "nav_travel": {
+          "type": "nav",
+          "settings": {
+            "title": "Travel",
+            "collection_handle": "outdoor-travel"
+          }
+        },
+        "nav_pets": {
+          "type": "nav",
+          "settings": {
+            "title": "Pets",
+            "collection_handle": "pet-supplies"
+          }
+        },
+        "nav_beauty": {
+          "type": "nav",
+          "settings": {
+            "title": "Beauty",
+            "collection_handle": "beauty-personal-care"
+          }
+        }
+      },
+      "block_order": [
+        "announcement_one",
+        "announcement_two",
+        "announcement_three",
+        "nav_home",
+        "nav_tech",
+        "nav_travel",
+        "nav_pets",
+        "nav_beauty"
+      ],
+      "settings": {}
+    },
+    "home_footer": {
+      "type": "snibzy-home-footer",
+      "settings": {}
+    }
   },
-  "order": ["showcase", "promise", "story", "features", "reviews", "related", "newsletter"]
+  "order": [
+    "chrome",
+    "showcase",
+    "promise",
+    "story",
+    "features",
+    "reviews",
+    "related",
+    "newsletter",
+    "home_footer"
+  ]
 }
