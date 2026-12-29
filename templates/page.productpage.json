@@ -1,0 +1,12 @@
+{
+  "sections": {
+    "showcase": { "type": "snibzy-page-product", "settings": {} },
+    "promise": { "type": "snibzy-trust-strip", "blocks": { "shipping": { "type": "promise", "settings": { "icon": "↗", "title": "Free shipping", "caption": "Across the USA" } }, "secure": { "type": "promise", "settings": { "icon": "◇", "title": "Secure payments", "caption": "100% protected" } }, "support": { "type": "promise", "settings": { "icon": "♡", "title": "Easy support", "caption": "Here to help" } }, "returns": { "type": "promise", "settings": { "icon": "↻", "title": "30-day returns", "caption": "Hassle-free" } } }, "block_order": ["shipping", "secure", "support", "returns"], "settings": { "style": "dark" } },
+    "story": { "type": "snibzy-product-story", "settings": {} },
+    "features": { "type": "snibzy-feature-tiles", "blocks": { "colors": { "type": "feature", "settings": { "icon": "◉", "title": "16 Colors", "caption": "Nebula effects" } }, "remote": { "type": "feature", "settings": { "icon": "▣", "title": "Remote Control", "caption": "Easy timer settings" } }, "rotation": { "type": "feature", "settings": { "icon": "↻", "title": "360° Rotation", "caption": "Projection anywhere" } }, "usb": { "type": "feature", "settings": { "icon": "⌁", "title": "USB Powered", "caption": "Energy conscious" } } }, "block_order": ["colors", "remote", "rotation", "usb"], "settings": {} },
+    "reviews": { "type": "snibzy-review-panel", "blocks": { "reviewone": { "type": "review", "settings": { "quote": "Absolutely love it. My kids can't get enough of it.", "name": "Sarah M." } }, "reviewtwo": { "type": "review", "settings": { "quote": "So relaxing and beautiful. Highly recommended!", "name": "David K." } }, "reviewthree": { "type": "review", "settings": { "quote": "Perfect for bedtime. Such a lovely touch.", "name": "Lisa T." } } }, "block_order": ["reviewone", "reviewtwo", "reviewthree"], "settings": {} },
+    "related": { "type": "snibzy-related-products", "settings": {} },
+    "newsletter": { "type": "snibzy-newsletter-panel", "settings": { "heading": "Stay in the loop.", "caption": "Good finds, new arrivals and a little something for your inbox." } }
+  },
+  "order": ["showcase", "promise", "story", "features", "reviews", "related", "newsletter"]
+}
