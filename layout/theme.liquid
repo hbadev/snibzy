@@ -18,6 +18,7 @@
     {%- render 'meta-tags' -%}
     {%- render 'stylesheets' -%}
     {{ 'snibzy-cart-drawer.css' | asset_url | stylesheet_tag }}
+    <script src="{{ 'snibzy-buy-now.js' | asset_url }}" defer></script>
     {% if template.name == 'index' or page.template_suffix == 'home' or page.template_suffix == 'productpage' %}
       {{ 'snibzy-pages.css' | asset_url | stylesheet_tag }}
       <script src="{{ 'snibzy-pages.js' | asset_url }}" defer></script>
