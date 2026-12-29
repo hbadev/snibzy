@@ -202,10 +202,6 @@
       ],
       "settings": {}
     },
-    "products": {
-      "type": "snibzy-product-showcase",
-      "settings": {}
-    },
     "editorial": {
       "type": "snibzy-editorial-banner",
       "settings": {
