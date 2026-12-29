@@ -269,16 +269,106 @@
                                          "settings":  {
 
                                                       }
-                                     }
+                                     },
+                     "mosaic":  {
+                                    "type":  "snibzy-shop-mosaic",
+                                    "blocks":  {
+                                                   "home":  {
+                                                                "type":  "tile",
+                                                                "settings":  {
+                                                                                 "kicker":  "COZY SPACES",
+                                                                                 "title":  "Home feels even better",
+                                                                                 "caption":  "Shop home finds",
+                                                                                 "image_url":  "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format\u0026fit=crop\u0026w=1000\u0026q=85"
+                                                                             }
+                                                            },
+                                                   "tech":  {
+                                                                "type":  "tile",
+                                                                "settings":  {
+                                                                                 "kicker":  "CLEVER TECHNOLOGY",
+                                                                                 "title":  "Bright ideas for daily life",
+                                                                                 "caption":  "Shop smart tech",
+                                                                                 "image_url":  "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format\u0026fit=crop\u0026w=800\u0026q=85"
+                                                                             }
+                                                            },
+                                                   "travel":  {
+                                                                  "type":  "tile",
+                                                                  "settings":  {
+                                                                                   "kicker":  "ON THE MOVE",
+                                                                                   "title":  "Ready for anywhere",
+                                                                                   "caption":  "Shop travel finds",
+                                                                                   "image_url":  "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format\u0026fit=crop\u0026w=800\u0026q=85"
+                                                                               }
+                                                              }
+                                               },
+                                    "block_order":  [
+                                                        "home",
+                                                        "tech",
+                                                        "travel"
+                                                    ],
+                                    "settings":  {
+
+                                                 }
+                                },
+                     "tabs":  {
+                                  "type":  "snibzy-tabbed-products",
+                                  "blocks":  {
+                                                 "trending":  {
+                                                                  "type":  "tab",
+                                                                  "settings":  {
+                                                                                   "title":  "Trending now",
+                                                                                   "badge":  "TRENDING"
+                                                                               }
+                                                              },
+                                                 "home":  {
+                                                              "type":  "tab",
+                                                              "settings":  {
+                                                                               "title":  "Home favorites",
+                                                                               "badge":  "GOOD FIND"
+                                                                           }
+                                                          },
+                                                 "gifts":  {
+                                                               "type":  "tab",
+                                                               "settings":  {
+                                                                                "title":  "Giftable finds",
+                                                                                "badge":  "BESTSELLER"
+                                                                            }
+                                                           }
+                                             },
+                                  "block_order":  [
+                                                      "trending",
+                                                      "home",
+                                                      "gifts"
+                                                  ],
+                                  "settings":  {
+
+                                               }
+                              },
+                     "featured_find":  {
+                                           "type":  "snibzy-featured-find",
+                                           "settings":  {
+
+                                                        }
+                                       },
+                     "deals":  {
+                                   "type":  "snibzy-deal-rail",
+                                   "settings":  {
+
+                                                }
+                               }
                  },
     "order":  [
                   "chrome",
                   "hero",
                   "trust",
                   "categories",
+                  "mosaic",
                   "products",
+                  "tabs",
                   "editorial",
+                  "featured_find",
                   "solutions",
+                  "deals",
                   "newsletter",
                   "home_footer"
               ]
