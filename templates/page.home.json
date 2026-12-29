@@ -85,7 +85,13 @@
             "primary_label": "Shop kitchen finds",
             "primary_link": "/collections/home-kitchen",
             "secondary_label": "Explore all finds",
-            "secondary_link": "/collections/all"
+            "secondary_link": "/collections/all",
+            "image_asset": "snibzy-hero-home.jpg",
+            "image_alt": "Sunlit living room with a sofa",
+            "photo_caption": "Thoughtful finds for your space",
+            "caption_icon": "home",
+            "image_x": 50,
+            "image_y": 65
           }
         },
         "slide_tech": {
@@ -98,7 +104,13 @@
             "primary_label": "Shop smart tech",
             "primary_link": "/collections/smart-gadgets-tech",
             "secondary_label": "Explore all finds",
-            "secondary_link": "/collections/all"
+            "secondary_link": "/collections/all",
+            "image_asset": "snibzy-hero-tech.jpg",
+            "image_alt": "Colorful home technology workspace",
+            "photo_caption": "Bright ideas for every day",
+            "caption_icon": "devices",
+            "image_x": 50,
+            "image_y": 50
           }
         },
         "slide_pets": {
@@ -111,7 +123,13 @@
             "primary_label": "Shop pet picks",
             "primary_link": "/collections/pet-supplies",
             "secondary_label": "Explore all finds",
-            "secondary_link": "/collections/all"
+            "secondary_link": "/collections/all",
+            "image_asset": "snibzy-hero-pets.jpg",
+            "image_alt": "Golden retriever at home",
+            "photo_caption": "For the ones with paws",
+            "caption_icon": "pets",
+            "image_x": 50,
+            "image_y": 50
           }
         },
         "slide_travel": {
@@ -124,7 +142,13 @@
             "primary_label": "Shop travel finds",
             "primary_link": "/collections/outdoor-travel",
             "secondary_label": "Explore all finds",
-            "secondary_link": "/collections/all"
+            "secondary_link": "/collections/all",
+            "image_asset": "snibzy-hero-travel.jpg",
+            "image_alt": "Suitcase ready for a trip",
+            "photo_caption": "Ready for what comes next",
+            "caption_icon": "flight_takeoff",
+            "image_x": 50,
+            "image_y": 50
           }
         }
       },
