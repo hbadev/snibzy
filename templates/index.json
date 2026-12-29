@@ -78,27 +78,65 @@
         "slide_one": {
           "type": "slide",
           "settings": {
-            "badge": "CURATED FOR YOU",
-            "heading": "Little upgrades.",
-            "highlight": "Big everyday wins.",
-            "description": "Clever finds for home, tech, travel, pets and daily life.",
-            "background_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85"
+            "badge": "HOME & KITCHEN",
+            "heading": "Clever tools.",
+            "highlight": "Made for everyday.",
+            "description": "Prep faster and make the little kitchen jobs feel easier with useful finds picked for real routines.",
+            "product_asset": "snibzy-prod-003.jpeg",
+            "primary_label": "Shop kitchen finds",
+            "primary_link": "/collections/home-kitchen",
+            "secondary_label": "Explore all finds",
+            "secondary_link": "/collections/all"
           }
         },
-        "slide_two": {
+        "slide_tech": {
           "type": "slide",
           "settings": {
-            "badge": "SMART FINDS",
-            "heading": "Make room for better.",
-            "highlight": "Find your happy place.",
-            "description": "Bring more comfort, color and clever ideas to every corner of your home.",
-            "background_url": "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=1800&q=85"
+            "badge": "SMART GADGETS",
+            "heading": "Small tech.",
+            "highlight": "Smarter daily moments.",
+            "description": "Discover practical tech that makes home, work and everyday tasks a little more convenient.",
+            "product_asset": "snibzy-prod-012.jpeg",
+            "primary_label": "Shop smart tech",
+            "primary_link": "/collections/smart-gadgets-tech",
+            "secondary_label": "Explore all finds",
+            "secondary_link": "/collections/all"
+          }
+        },
+        "slide_pets": {
+          "type": "slide",
+          "settings": {
+            "badge": "PET PICKS",
+            "heading": "More joy.",
+            "highlight": "For the pet people.",
+            "description": "Thoughtful everyday picks for happier play, easier care and all the little moments with your pets.",
+            "product_asset": "snibzy-prod-006.jpeg",
+            "primary_label": "Shop pet picks",
+            "primary_link": "/collections/pet-supplies",
+            "secondary_label": "Explore all finds",
+            "secondary_link": "/collections/all"
+          }
+        },
+        "slide_travel": {
+          "type": "slide",
+          "settings": {
+            "badge": "TRAVEL GEAR",
+            "heading": "Pack lighter.",
+            "highlight": "Go a little farther.",
+            "description": "Keep the essentials organized and make room for more good moments wherever you are headed.",
+            "product_asset": "snibzy-prod-002.jpeg",
+            "primary_label": "Shop travel finds",
+            "primary_link": "/collections/outdoor-travel",
+            "secondary_label": "Explore all finds",
+            "secondary_link": "/collections/all"
           }
         }
       },
       "block_order": [
         "slide_one",
-        "slide_two"
+        "slide_tech",
+        "slide_pets",
+        "slide_travel"
       ],
       "settings": {}
     },
@@ -153,42 +191,48 @@
           "type": "category",
           "settings": {
             "title": "Home & Kitchen",
-            "image_url": "https://cooksmartpicks.com/wp-content/uploads/2026/11/viral-tiktok-kitchen-gadgets-uk-europe-1-fullstar-vegetable-chopper.webp"
+            "image_asset": "snibzy-prod-003.jpeg",
+            "link": "/collections/home-kitchen"
           }
         },
         "tech": {
           "type": "category",
           "settings": {
             "title": "Smart Tech",
-            "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85"
+            "image_asset": "snibzy-prod-012.jpeg",
+            "link": "/collections/smart-gadgets-tech"
           }
         },
         "car": {
           "type": "category",
           "settings": {
             "title": "Car Essentials",
-            "image_url": "https://www.dropified.com/wp-content/uploads/2026/12/dropified-finder-20261202-car-vacuum.webp"
+            "image_asset": "snibzy-prod-001.jpeg",
+            "link": "/collections/car-accessories"
           }
         },
         "pets": {
           "type": "category",
           "settings": {
             "title": "Pet Picks",
-            "image_url": "https://rapidtok.com/product-image/1732025694346645984"
+            "image_asset": "snibzy-prod-006.jpeg",
+            "link": "/collections/pet-supplies"
           }
         },
         "travel": {
           "type": "category",
           "settings": {
             "title": "Travel Gear",
-            "image_url": "https://img.hqfulfillment.com/uploads/images/20260630/8430384a6a5dd57336b63703d3e5c97d.png"
+            "image_asset": "snibzy-prod-002.jpeg",
+            "link": "/collections/outdoor-travel"
           }
         },
         "beauty": {
           "type": "category",
           "settings": {
             "title": "Beauty & Care",
-            "image_url": "https://lovelya.fr/cdn/shop/files/IMG-1794.png?v=1786557298&width=1600"
+            "image_asset": "snibzy-prod-093.jpeg",
+            "link": "/collections/beauty-personal-care"
           }
         }
       },
@@ -205,7 +249,12 @@
     "editorial": {
       "type": "snibzy-editorial-banner",
       "settings": {
-        "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85"
+        "eyebrow": "A BETTER START TO YOUR MORNING",
+        "heading": "Cafe-style moments, at home.",
+        "caption": "The rechargeable milk frother makes creamy coffee, matcha and hot chocolate an easy part of your day.",
+        "image_asset": "snibzy-prod-095.jpeg",
+        "button_label": "Shop the milk frother",
+        "link": "/products/rechargeable-handheld-electric-milk-frother-with-stand"
       }
     },
     "solutions": {
@@ -216,8 +265,9 @@
           "settings": {
             "title": "Pet hair, handled",
             "caption": "A fresher home starts here.",
-            "image_url": "https://rapidtok.com/product-image/1732025694346645984",
-            "icon": "pets"
+            "icon": "pets",
+            "image_asset": "snibzy-prod-008.jpeg",
+            "link": "/collections/pet-supplies"
           }
         },
         "kitchen": {
@@ -225,8 +275,9 @@
           "settings": {
             "title": "Kitchen, made clever",
             "caption": "Little helpers for busy days.",
-            "image_url": "https://cooksmartpicks.com/wp-content/uploads/2026/11/viral-tiktok-kitchen-gadgets-uk-europe-1-fullstar-vegetable-chopper.webp",
-            "icon": "restaurant"
+            "icon": "restaurant",
+            "image_asset": "snibzy-prod-003.jpeg",
+            "link": "/collections/home-kitchen"
           }
         },
         "travel": {
@@ -234,8 +285,9 @@
           "settings": {
             "title": "Ready to roam",
             "caption": "Pack light. Go far.",
-            "image_url": "https://img.hqfulfillment.com/uploads/images/20260630/8430384a6a5dd57336b63703d3e5c97d.png",
-            "icon": "luggage"
+            "icon": "luggage",
+            "image_asset": "snibzy-prod-002.jpeg",
+            "link": "/collections/outdoor-travel"
           }
         }
       },
@@ -266,7 +318,8 @@
             "kicker": "COZY SPACES",
             "title": "Home feels even better",
             "caption": "Shop home finds",
-            "image_url": "https://cooksmartpicks.com/wp-content/uploads/2026/11/viral-tiktok-kitchen-gadgets-uk-europe-1-fullstar-vegetable-chopper.webp"
+            "image_asset": "snibzy-prod-003.jpeg",
+            "link": "/collections/home-kitchen"
           }
         },
         "tech": {
@@ -275,7 +328,8 @@
             "kicker": "CLEVER TECHNOLOGY",
             "title": "Bright ideas for daily life",
             "caption": "Shop smart tech",
-            "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85"
+            "image_asset": "snibzy-prod-012.jpeg",
+            "link": "/collections/smart-gadgets-tech"
           }
         },
         "travel": {
@@ -284,7 +338,8 @@
             "kicker": "ON THE MOVE",
             "title": "Ready for anywhere",
             "caption": "Shop travel finds",
-            "image_url": "https://img.hqfulfillment.com/uploads/images/20260630/8430384a6a5dd57336b63703d3e5c97d.png"
+            "image_asset": "snibzy-prod-002.jpeg",
+            "link": "/collections/outdoor-travel"
           }
         }
       },
@@ -483,10 +538,11 @@
     "featured_find": {
       "type": "snibzy-featured-find",
       "settings": {
-        "heading": "Astronaut Galaxy Star Projector",
-        "description": "Bring colorful nebula light into a cozy evening. A small upgrade with a big sense of wonder.",
-        "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85",
-        "fallback_price": "$39.99"
+        "heading": "Stay ready for the road.",
+        "description": "Keep a compact air compressor close for quick tire top-ups at home or on your next drive.",
+        "fallback_price": "$49.99",
+        "product": "portable-tire-inflator",
+        "image_asset": "snibzy-prod-005.jpeg"
       }
     },
     "deals": {
