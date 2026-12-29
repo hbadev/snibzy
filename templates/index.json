@@ -78,20 +78,20 @@
         "slide_one": {
           "type": "slide",
           "settings": {
-            "badge": "HOME & KITCHEN",
-            "heading": "Clever tools.",
-            "highlight": "Made for everyday.",
-            "description": "Prep faster and make the little kitchen jobs feel easier with useful finds picked for real routines.",
-            "primary_label": "Shop kitchen finds",
-            "primary_link": "/collections/home-kitchen",
+            "badge": "CURATED FOR YOU",
+            "heading": "Little upgrades.",
+            "highlight": "Big everyday wins.",
+            "description": "Clever finds for home, tech, travel, pets and daily life — picked to make the little moments easier.",
+            "primary_label": "Shop bestsellers",
+            "primary_link": "/collections/all",
             "secondary_label": "Explore all finds",
             "secondary_link": "/collections/all",
-            "image_asset": "snibzy-hero-home.jpg",
-            "image_alt": "Sunlit living room with a sofa",
-            "photo_caption": "Thoughtful finds for your space",
-            "caption_icon": "home",
+            "image_asset": "snibzy-hero-slide-1.svg",
+            "image_alt": "Astronaut galaxy projector, portable blender, tire inflator and lint roller on peach pedestals",
+            "photo_caption": "Made for everyday moments",
+            "caption_icon": "favorite",
             "image_x": 50,
-            "image_y": 65
+            "image_y": 50
           }
         },
         "slide_tech": {
@@ -105,8 +105,8 @@
             "primary_link": "/collections/smart-gadgets-tech",
             "secondary_label": "Explore all finds",
             "secondary_link": "/collections/all",
-            "image_asset": "snibzy-hero-tech.jpg",
-            "image_alt": "Colorful home technology workspace",
+            "image_asset": "snibzy-hero-slide-2.svg",
+            "image_alt": "Mini projector, wireless earbuds, smartwatch and charging stand on lavender pedestals",
             "photo_caption": "Bright ideas for every day",
             "caption_icon": "devices",
             "image_x": 50,
@@ -124,29 +124,10 @@
             "primary_link": "/collections/pet-supplies",
             "secondary_label": "Explore all finds",
             "secondary_link": "/collections/all",
-            "image_asset": "snibzy-hero-pets.jpg",
-            "image_alt": "Golden retriever at home",
+            "image_asset": "snibzy-hero-slide-3.svg",
+            "image_alt": "Golden retriever beside a slow feeder bowl, brush and leash",
             "photo_caption": "For the ones with paws",
             "caption_icon": "pets",
-            "image_x": 50,
-            "image_y": 50
-          }
-        },
-        "slide_travel": {
-          "type": "slide",
-          "settings": {
-            "badge": "TRAVEL GEAR",
-            "heading": "Pack lighter.",
-            "highlight": "Go a little farther.",
-            "description": "Keep the essentials organized and make room for more good moments wherever you are headed.",
-            "primary_label": "Shop travel finds",
-            "primary_link": "/collections/outdoor-travel",
-            "secondary_label": "Explore all finds",
-            "secondary_link": "/collections/all",
-            "image_asset": "snibzy-hero-travel.jpg",
-            "image_alt": "Suitcase ready for a trip",
-            "photo_caption": "Ready for what comes next",
-            "caption_icon": "flight_takeoff",
             "image_x": 50,
             "image_y": 50
           }
@@ -155,8 +136,7 @@
       "block_order": [
         "slide_one",
         "slide_tech",
-        "slide_pets",
-        "slide_travel"
+        "slide_pets"
       ],
       "settings": {}
     },
