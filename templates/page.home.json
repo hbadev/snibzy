@@ -187,7 +187,7 @@
     "categories": {
       "type": "snibzy-category-gallery",
       "blocks": {
-        "home": {
+        "category_01": {
           "type": "category",
           "settings": {
             "title": "Home & Kitchen",
@@ -195,54 +195,90 @@
             "link": "/collections/home-kitchen"
           }
         },
-        "tech": {
+        "category_02": {
           "type": "category",
           "settings": {
-            "title": "Smart Tech",
+            "title": "Smart Gadgets & Tech",
             "image_asset": "snibzy-prod-012.jpeg",
             "link": "/collections/smart-gadgets-tech"
           }
         },
-        "car": {
+        "category_03": {
           "type": "category",
           "settings": {
-            "title": "Car Essentials",
-            "image_asset": "snibzy-prod-001.jpeg",
-            "link": "/collections/car-accessories"
-          }
-        },
-        "pets": {
-          "type": "category",
-          "settings": {
-            "title": "Pet Picks",
+            "title": "Pet Supplies",
             "image_asset": "snibzy-prod-006.jpeg",
             "link": "/collections/pet-supplies"
           }
         },
-        "travel": {
+        "category_04": {
           "type": "category",
           "settings": {
-            "title": "Travel Gear",
+            "title": "Car Accessories",
+            "image_asset": "snibzy-prod-001.jpeg",
+            "link": "/collections/car-accessories"
+          }
+        },
+        "category_05": {
+          "type": "category",
+          "settings": {
+            "title": "Outdoor & Travel",
             "image_asset": "snibzy-prod-002.jpeg",
             "link": "/collections/outdoor-travel"
           }
         },
-        "beauty": {
+        "category_06": {
           "type": "category",
           "settings": {
-            "title": "Beauty & Care",
-            "image_asset": "snibzy-prod-093.jpeg",
+            "title": "Beauty & Personal Care",
+            "image_asset": "snibzy-prod-011.jpeg",
             "link": "/collections/beauty-personal-care"
+          }
+        },
+        "category_07": {
+          "type": "category",
+          "settings": {
+            "title": "Cleaning & Organization",
+            "image_asset": "snibzy-prod-022.jpeg",
+            "link": "/collections/cleaning-organization"
+          }
+        },
+        "category_08": {
+          "type": "category",
+          "settings": {
+            "title": "Eco-Friendly Everyday",
+            "image_asset": "snibzy-prod-029.jpeg",
+            "link": "/collections/eco-friendly-everyday"
+          }
+        },
+        "category_09": {
+          "type": "category",
+          "settings": {
+            "title": "Fitness & Wellness",
+            "image_asset": "snibzy-prod-065.jpeg",
+            "link": "/collections/fitness-wellness"
+          }
+        },
+        "category_10": {
+          "type": "category",
+          "settings": {
+            "title": "Baby & Kids",
+            "image_asset": "snibzy-prod-009.jpeg",
+            "link": "/collections/baby-kids"
           }
         }
       },
       "block_order": [
-        "home",
-        "tech",
-        "car",
-        "pets",
-        "travel",
-        "beauty"
+        "category_01",
+        "category_02",
+        "category_03",
+        "category_04",
+        "category_05",
+        "category_06",
+        "category_07",
+        "category_08",
+        "category_09",
+        "category_10"
       ],
       "settings": {}
     },
@@ -353,16 +389,7 @@
     "tabs": {
       "type": "snibzy-tabbed-products",
       "blocks": {
-        "trending": {
-          "type": "tab",
-          "settings": {
-            "title": "Smart Tech",
-            "badge": "TRENDING",
-            "product_type": "Smart Gadgets & Tech",
-            "collection_handle": "smart-gadgets-tech"
-          }
-        },
-        "home": {
+        "tab_01": {
           "type": "tab",
           "settings": {
             "title": "Home & Kitchen",
@@ -371,164 +398,219 @@
             "collection_handle": "home-kitchen"
           }
         },
-        "gifts": {
+        "tab_02": {
           "type": "tab",
           "settings": {
-            "title": "Pet Picks",
-            "badge": "BESTSELLER",
+            "title": "Smart Gadgets & Tech",
+            "badge": "TRENDING",
+            "product_type": "Smart Gadgets & Tech",
+            "collection_handle": "smart-gadgets-tech"
+          }
+        },
+        "tab_03": {
+          "type": "tab",
+          "settings": {
+            "title": "Pet Supplies",
+            "badge": "GOOD FIND",
             "product_type": "Pet Supplies",
             "collection_handle": "pet-supplies"
           }
         },
-        "preview_prod_004": {
-          "type": "preview",
+        "tab_04": {
+          "type": "tab",
           "settings": {
-            "tab": "Smart Tech",
-            "title": "Astronaut Galaxy Star Projector  Nebula Night Light with Remote, Tim",
-            "price": "$39.99",
-            "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85",
-            "fallback_asset": "snibzy-prod-004.jpeg",
-            "product_handle": "galaxy-star-projector"
+            "title": "Car Accessories",
+            "badge": "TRENDING",
+            "product_type": "Car Accessories",
+            "collection_handle": "car-accessories"
           }
         },
-        "preview_prod_012": {
-          "type": "preview",
+        "tab_05": {
+          "type": "tab",
           "settings": {
-            "tab": "Smart Tech",
-            "title": "Electric Air Duster Cordless Turbo Fan - Rechargeable Compressed Air",
-            "price": "$34.99",
-            "image_url": "https://m.media-amazon.com/images/I/715gJgPXp+L._AC_SL1500_.jpg",
-            "fallback_asset": "snibzy-prod-012.jpeg",
-            "product_handle": "cordless-turbo-electric-air-duster"
+            "title": "Outdoor & Travel",
+            "badge": "GOOD FIND",
+            "product_type": "Outdoor & Travel",
+            "collection_handle": "outdoor-travel"
           }
         },
-        "preview_prod_026": {
-          "type": "preview",
+        "tab_06": {
+          "type": "tab",
           "settings": {
-            "tab": "Smart Tech",
-            "title": "Mini Bluetooth Label Printer  Inkless Thermal Label Maker for Home, ",
-            "price": "$39.99",
-            "image_url": "https://www.dropified.com/wp-content/uploads/2026/12/dropified-finder-20261202-thermal-printer-200623.webp",
-            "fallback_asset": "snibzy-prod-026.jpeg",
-            "product_handle": "mini-bluetooth-label-printer"
+            "title": "Beauty & Personal Care",
+            "badge": "TRENDING",
+            "product_type": "Beauty & Personal Care",
+            "collection_handle": "beauty-personal-care"
           }
         },
-        "preview_prod_033": {
-          "type": "preview",
+        "tab_07": {
+          "type": "tab",
           "settings": {
-            "tab": "Smart Tech",
-            "title": "Motion Sensor Cabinet Lights 3-Pack  Rechargeable Wireless LED Under",
-            "price": "$24.99",
-            "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S5e8848c772a94d8e8c6d256f05f5c30fU.png_640x640.png",
-            "fallback_asset": "snibzy-prod-033.jpeg",
-            "product_handle": "motion-sensor-cabinet-lights"
+            "title": "Cleaning & Organization",
+            "badge": "GOOD FIND",
+            "product_type": "Cleaning & Organization",
+            "collection_handle": "cleaning-organization"
           }
         },
-        "preview_prod_003": {
+        "tab_08": {
+          "type": "tab",
+          "settings": {
+            "title": "Eco-Friendly Everyday",
+            "badge": "TRENDING",
+            "product_type": "Eco-Friendly Everyday",
+            "collection_handle": "eco-friendly-everyday"
+          }
+        },
+        "tab_09": {
+          "type": "tab",
+          "settings": {
+            "title": "Fitness & Wellness",
+            "badge": "GOOD FIND",
+            "product_type": "Fitness & Wellness",
+            "collection_handle": "fitness-wellness"
+          }
+        },
+        "tab_10": {
+          "type": "tab",
+          "settings": {
+            "title": "Baby & Kids",
+            "badge": "TRENDING",
+            "product_type": "Baby & Kids",
+            "collection_handle": "baby-kids"
+          }
+        },
+        "preview_01": {
           "type": "preview",
           "settings": {
             "tab": "Home & Kitchen",
-            "title": "4-in-1 Vegetable Chopper Dicer with Container - Slice, Dice & Spiral",
+            "product_handle": "4-in-1-press-down-vegetable-chopper-dicer-with-container",
+            "title": "4-in-1 Vegetable Chopper Dicer with Container - Slice, Dice & Spiralize in Seconds for Meal Prep",
             "price": "$29.99",
-            "image_url": "https://cooksmartpicks.com/wp-content/uploads/2026/11/viral-tiktok-kitchen-gadgets-uk-europe-1-fullstar-vegetable-chopper.webp",
-            "fallback_asset": "snibzy-prod-003.jpeg",
-            "product_handle": "4-in-1-press-down-vegetable-chopper-dicer-with-container"
+            "image_url": "",
+            "fallback_asset": "snibzy-prod-003.jpeg"
           }
         },
-        "preview_prod_038": {
+        "preview_02": {
           "type": "preview",
           "settings": {
-            "tab": "Home & Kitchen",
-            "title": "Cordless Handheld Vacuum Sealer with Reusable Bags - Keep Meal Prep ",
-            "price": "$27.99",
-            "image_url": "https://cooksmartpicks.com/wp-content/uploads/2026/11/viral-tiktok-kitchen-gadgets-uk-europe-4-cordless-handheld-vacuum-sealer.webp",
-            "fallback_asset": "snibzy-prod-038.jpeg",
-            "product_handle": "cordless-handheld-vacuum-sealer-with-reusable-bags"
-          }
-        },
-        "preview_prod_055": {
-          "type": "preview",
-          "settings": {
-            "tab": "Home & Kitchen",
-            "title": "Automatic Pan Stirrer Rechargeable - Hands-Free Self Stirring for So",
-            "price": "$29.99",
-            "image_url": "https://images.uncommongoods.com/images/items/49100/49101_1_640px.jpg",
-            "fallback_asset": "snibzy-prod-055.jpeg",
-            "product_handle": "rechargeable-automatic-pan-stirrer"
-          }
-        },
-        "preview_prod_066": {
-          "type": "preview",
-          "settings": {
-            "tab": "Home & Kitchen",
-            "title": "2-in-1 Meat Tenderizer & Marinade Injector - 30 Stainless Needles, 9",
+            "tab": "Smart Gadgets & Tech",
+            "product_handle": "cordless-turbo-electric-air-duster",
+            "title": "Electric Air Duster Cordless Turbo Fan - Rechargeable Compressed Air Blower for Keyboard, PC and Car",
             "price": "$34.99",
-            "image_url": "https://flilive.com/cdn/shop/files/102529694036918273.webp?v=1797066422&width=500",
-            "fallback_asset": "snibzy-prod-066.jpeg",
-            "product_handle": "2-in-1-meat-tenderizer-marinade-injector"
+            "image_url": "",
+            "fallback_asset": "snibzy-prod-012.jpeg"
           }
         },
-        "preview_prod_006": {
+        "preview_03": {
           "type": "preview",
           "settings": {
-            "tab": "Pet Picks",
-            "title": "Interactive Slow Feeder Dog Bowl with Rolling Ball  Anti-Gulp Puzzle",
+            "tab": "Pet Supplies",
+            "product_handle": "interactive-slow-feeder-dog-bowl-rolling-ball",
+            "title": "Interactive Slow Feeder Dog Bowl with Rolling Ball  Anti-Gulp Puzzle Feeder for Fast Eaters",
             "price": "$19.99",
-            "image_url": "https://rapidtok.com/product-image/1732025694346645984",
-            "fallback_asset": "snibzy-prod-006.jpeg",
-            "product_handle": "interactive-slow-feeder-dog-bowl-rolling-ball"
+            "image_url": "",
+            "fallback_asset": "snibzy-prod-006.jpeg"
           }
         },
-        "preview_prod_008": {
+        "preview_04": {
           "type": "preview",
           "settings": {
-            "tab": "Pet Picks",
-            "title": "Reusable Electrostatic Pet Hair Remover Glove 2-Pack  Lifts Dog & Ca",
+            "tab": "Car Accessories",
+            "product_handle": "cordless-car-vacuum",
+            "title": "Cordless Car Vacuum Cleaner  Powerful Handheld Mini Vacuum for Car Interior, Home & Office",
+            "price": "$34.99",
+            "image_url": "",
+            "fallback_asset": "snibzy-prod-001.jpeg"
+          }
+        },
+        "preview_05": {
+          "type": "preview",
+          "settings": {
+            "tab": "Outdoor & Travel",
+            "product_handle": "compression-packing-cubes-6-piece-set-space-saving-travel-organizer-ba",
+            "title": "Compression Packing Cubes 6-Piece Set - Space-Saving Travel Organizer Bags for Carry-On Luggage",
+            "price": "$29.99",
+            "image_url": "",
+            "fallback_asset": "snibzy-prod-002.jpeg"
+          }
+        },
+        "preview_06": {
+          "type": "preview",
+          "settings": {
+            "tab": "Beauty & Personal Care",
+            "product_handle": "contoured-facial-massage-brush",
+            "title": "Facial Massage Brush - Contoured Soft-Bristle Brush for Morning Skincare Routine",
+            "price": "$14.99",
+            "image_url": "",
+            "fallback_asset": "snibzy-prod-011.jpeg"
+          }
+        },
+        "preview_07": {
+          "type": "preview",
+          "settings": {
+            "tab": "Cleaning & Organization",
+            "product_handle": "chenille-shoe-washing-machine-bag-2-pack",
+            "title": "Shoe Washing Machine Bag 2-Pack - Chenille Sneaker Laundry Bags for Washer Protection",
             "price": "$19.99",
-            "image_url": "https://m.media-amazon.com/images/I/81j4aITGXnL._AC_SL1500_.jpg",
-            "fallback_asset": "snibzy-prod-008.jpeg",
-            "product_handle": "electrostatic-pet-hair-remover-glove-2-pack"
+            "image_url": "",
+            "fallback_asset": "snibzy-prod-022.jpeg"
           }
         },
-        "preview_prod_010": {
+        "preview_08": {
           "type": "preview",
           "settings": {
-            "tab": "Pet Picks",
-            "title": "Reusable Pet Hair Remover Roller for Couch, Carpet and Car Seats - N",
+            "tab": "Eco-Friendly Everyday",
+            "product_handle": "swedish-dishcloths-10-pack-reusable-cellulose-sponge-cloths",
+            "title": "Swedish Dishcloths 10-Pack - Reusable Cellulose Sponge Cloths, Absorbent Washable Paper Towel Alternative for Kitchen",
             "price": "$19.99",
-            "image_url": "https://m.media-amazon.com/images/I/413sBkqs+HL.jpg",
-            "fallback_asset": "snibzy-prod-010.jpeg",
-            "product_handle": "reusable-pet-hair-remover-roller-furniture"
+            "image_url": "",
+            "fallback_asset": "snibzy-prod-029.jpeg"
           }
         },
-        "preview_prod_018": {
+        "preview_09": {
           "type": "preview",
           "settings": {
-            "tab": "Pet Picks",
-            "title": "Rechargeable Flapping Bird Cat Toy  Touch-Activated Interactive Chir",
+            "tab": "Fitness & Wellness",
+            "product_handle": "usb-portable-blender-mini",
+            "title": "Portable Blender USB Rechargeable - Mini Personal Blender for Smoothies and Protein Shakes",
+            "price": "$29.99",
+            "image_url": "",
+            "fallback_asset": "snibzy-prod-065.jpeg"
+          }
+        },
+        "preview_10": {
+          "type": "preview",
+          "settings": {
+            "tab": "Baby & Kids",
+            "product_handle": "portable-baby-white-noise-machine-rechargeable",
+            "title": "Portable Baby White Noise Machine - Rechargeable Sound Soother with Timer for Nursery and Travel",
             "price": "$24.99",
-            "image_url": "https://cdn.shopify.com/s/files/1/0642/7200/7239/files/Hdfc6c0ea3a324978a2e5722254f5b9a9j.png",
-            "fallback_asset": "snibzy-prod-018.jpeg",
-            "product_handle": "rechargeable-flapping-bird-cat-toy"
+            "image_url": "",
+            "fallback_asset": "snibzy-prod-009.jpeg"
           }
         }
       },
       "block_order": [
-        "trending",
-        "home",
-        "gifts",
-        "preview_prod_004",
-        "preview_prod_012",
-        "preview_prod_026",
-        "preview_prod_033",
-        "preview_prod_003",
-        "preview_prod_038",
-        "preview_prod_055",
-        "preview_prod_066",
-        "preview_prod_006",
-        "preview_prod_008",
-        "preview_prod_010",
-        "preview_prod_018"
+        "tab_01",
+        "tab_02",
+        "tab_03",
+        "tab_04",
+        "tab_05",
+        "tab_06",
+        "tab_07",
+        "tab_08",
+        "tab_09",
+        "tab_10",
+        "preview_01",
+        "preview_02",
+        "preview_03",
+        "preview_04",
+        "preview_05",
+        "preview_06",
+        "preview_07",
+        "preview_08",
+        "preview_09",
+        "preview_10"
       ],
       "settings": {
         "heading": "Shop the clever finds.",
@@ -548,7 +630,7 @@
     "deals": {
       "type": "snibzy-deal-rail",
       "settings": {
-        "collection_handle": "smart-gadgets-tech"
+        "collection_handle": ""
       },
       "blocks": {
         "preview_prod_001": {
