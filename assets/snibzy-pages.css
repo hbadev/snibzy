@@ -53,3 +53,8 @@ body .sn-tabs{display:none!important}
 /* Editorial/featured product photos fill their panels instead of sitting small. */
 body .sn-editorial__visual img{padding:clamp(8px,1.5vw,20px);max-height:520px}
 body .sn-find__visual img{width:100%;height:100%;max-height:460px;padding:10px}
+
+/* Homepage tile/card images: whole product visible, never cropped. */
+body .sn-mosaic__tile{background:#fff8f4}
+body .sn-mosaic__tile img{object-fit:contain;object-position:center 38%;padding:14px 14px 74px;box-sizing:border-box}
+body .sn-cat-s__grid img{object-fit:contain!important;background:#fff8f4}
