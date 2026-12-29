@@ -27,31 +27,36 @@
         "nav_home": {
           "type": "nav",
           "settings": {
-            "title": "Home & Living"
+            "title": "Home & Living",
+            "collection_handle": "home-kitchen"
           }
         },
         "nav_tech": {
           "type": "nav",
           "settings": {
-            "title": "Tech"
+            "title": "Tech",
+            "collection_handle": "smart-gadgets-tech"
           }
         },
         "nav_travel": {
           "type": "nav",
           "settings": {
-            "title": "Travel"
+            "title": "Travel",
+            "collection_handle": "outdoor-travel"
           }
         },
         "nav_pets": {
           "type": "nav",
           "settings": {
-            "title": "Pets"
+            "title": "Pets",
+            "collection_handle": "pet-supplies"
           }
         },
         "nav_beauty": {
           "type": "nav",
           "settings": {
-            "title": "Beauty"
+            "title": "Beauty",
+            "collection_handle": "beauty-personal-care"
           }
         }
       },
@@ -302,7 +307,8 @@
           "settings": {
             "title": "Smart Tech",
             "badge": "TRENDING",
-            "product_type": "Smart Gadgets & Tech"
+            "product_type": "Smart Gadgets & Tech",
+            "collection_handle": "smart-gadgets-tech"
           }
         },
         "home": {
@@ -310,7 +316,8 @@
           "settings": {
             "title": "Home & Kitchen",
             "badge": "GOOD FIND",
-            "product_type": "Home & Kitchen"
+            "product_type": "Home & Kitchen",
+            "collection_handle": "home-kitchen"
           }
         },
         "gifts": {
@@ -318,7 +325,8 @@
           "settings": {
             "title": "Pet Picks",
             "badge": "BESTSELLER",
-            "product_type": "Pet Supplies"
+            "product_type": "Pet Supplies",
+            "collection_handle": "pet-supplies"
           }
         },
         "preview_prod_004": {
@@ -475,7 +483,9 @@
     },
     "deals": {
       "type": "snibzy-deal-rail",
-      "settings": {},
+      "settings": {
+        "collection_handle": "smart-gadgets-tech"
+      },
       "blocks": {
         "preview_prod_001": {
           "type": "preview",
