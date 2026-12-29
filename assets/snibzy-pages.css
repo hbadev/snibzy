@@ -40,3 +40,10 @@ body .sn-reviews-s__grid.sn-slider__track{display:flex;overflow-x:auto;gap:0}bod
 /* Homepage sections share the collection-page canvas: capped width with page margins, not full-bleed. */
 body .sn-chrome,body .sn-hcarousel,body .sn-trust-s,body .sn-cat-s,body .sn-editorial,body .sn-solutions-s,body .sn-news-s,body .sn-home-footer,body .sn-mosaic,body .sn-tabs,body .sn-find,body .sn-deals,body .sn-popular{max-width:1600px;margin-left:auto;margin-right:auto}
 body .sn-trust-s,body .sn-cat-s,body .sn-editorial,body .sn-solutions-s,body .sn-news-s{padding-inline:clamp(14px,2vw,30px)}
+
+/* One aligned canvas for every homepage section: identical left/right edges. */
+body .sn-chrome,body .sn-hcarousel,body .sn-trust-s,body .sn-ctabs,body .sn-cat-s,body .sn-mosaic,body .sn-tabs,body .sn-popular,body .sn-editorial,body .sn-find,body .sn-solutions-s,body .sn-deals,body .sn-news-s,body .sn-home-footer{width:min(1600px,calc(100% - clamp(24px,3vw,56px)));max-width:1600px;margin-left:auto;margin-right:auto;box-sizing:border-box}
+body .sn-chrome{padding-left:0;padding-right:0}
+body .sn-editorial{padding-left:0;padding-right:0}
+body .sn-trust-s,body .sn-cat-s,body .sn-solutions-s,body .sn-news-s{padding-left:0;padding-right:0}
+@media(max-width:700px){body .sn-chrome,body .sn-hcarousel,body .sn-trust-s,body .sn-ctabs,body .sn-cat-s,body .sn-mosaic,body .sn-tabs,body .sn-popular,body .sn-editorial,body .sn-find,body .sn-solutions-s,body .sn-deals,body .sn-news-s,body .sn-home-footer{width:calc(100% - 24px)}}

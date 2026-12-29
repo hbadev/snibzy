@@ -1,0 +1,54 @@
+<style>
+.sn-atc-btn{border-radius:24px;padding:11px 8px;font-size:12px;font-weight:850;cursor:pointer;background:#fff;border:1.5px solid #171719;color:#171719;transition:all .25s;flex:1}
+.sn-atc-btn:hover{background:#171719;color:#fff}
+.sn-atc-btn[disabled]{opacity:.6;cursor:default}
+.sn-atc-form{display:flex!important;gap:8px}
+.sn-atc-form>button{flex:1}
+</style>
+<script>
+(function(){
+  function updateCount(){
+    fetch('/cart.js',{credentials:'same-origin'}).then(function(r){return r.json()}).then(function(cart){
+      document.querySelectorAll('.sn-chrome__count').forEach(function(el){
+        el.textContent=cart.item_count;el.style.display=cart.item_count?'grid':'none';
+      });
+    }).catch(function(){});
+  }
+  function addToCart(button){
+    var form=button.closest('form');if(!form||button.disabled)return;
+    var label=button.textContent;
+    button.disabled=true;button.textContent='Adding…';
+    fetch('/cart/add.js',{method:'POST',body:new FormData(form),credentials:'same-origin',headers:{Accept:'application/json'}})
+      .then(function(r){if(!r.ok)return r.json().then(function(e){throw new Error(e.description||'Could not add')});return r.json()})
+      .then(function(){
+        button.textContent='Added ✓';updateCount();
+        document.dispatchEvent(new CustomEvent('snibzy:cart-updated'));
+        setTimeout(function(){button.disabled=false;button.textContent=label},1600);
+      })
+      .catch(function(err){
+        button.disabled=false;button.textContent=label;
+        alert(err.message||'Could not add this item. Please try again.');
+      });
+  }
+  document.addEventListener('click',function(e){
+    var b=e.target.closest('[data-sn-add-cart]');
+    if(b){e.preventDefault();addToCart(b)}
+  });
+  function inject(){
+    document.querySelectorAll('form[action*="/cart/add"] button[type="submit"]').forEach(function(buy){
+      if(!/buy now/i.test(buy.textContent))return;
+      var form=buy.closest('form');
+      if(!form||form.querySelector('[data-sn-add-cart]'))return;
+      if(buy.closest('.sn-ctabs'))return;
+      var atc=document.createElement('button');
+      atc.type='button';atc.className='sn-atc-btn';atc.setAttribute('data-sn-add-cart','');
+      atc.textContent=buy.disabled?'Sold out':'Add to cart';
+      atc.disabled=buy.disabled;
+      form.classList.add('sn-atc-form');
+      form.insertBefore(atc,buy);
+    });
+  }
+  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',inject);else inject();
+  var t;new MutationObserver(function(){clearTimeout(t);t=setTimeout(inject,300)}).observe(document.body,{childList:true,subtree:true});
+})();
+</script>
