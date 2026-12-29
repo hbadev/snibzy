@@ -23,6 +23,9 @@
       {{ 'snibzy-pages.css' | asset_url | stylesheet_tag }}
       <script src="{{ 'snibzy-pages.js' | asset_url }}" defer></script>
     {% endif %}
+    {% if template.name == 'page' and page.template_suffix == 'home' %}
+      <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,500,0,0">
+    {% endif %}
     {%- render 'card-hover-effect-styles' -%}
     {%- render 'scripts' -%}
     {%- render 'theme-styles-variables' -%}

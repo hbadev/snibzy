@@ -1,12 +1,285 @@
 {
-  "sections": {
-    "hero": { "type": "snibzy-page-hero", "settings": {} },
-    "trust": { "type": "snibzy-trust-strip", "blocks": { "shipping": { "type": "promise", "settings": { "icon": "↗", "title": "Thoughtful finds", "caption": "Picked for everyday" } }, "secure": { "type": "promise", "settings": { "icon": "◇", "title": "Secure checkout", "caption": "Shop with confidence" } }, "support": { "type": "promise", "settings": { "icon": "♡", "title": "Easy support", "caption": "Here when you need us" } }, "weekly": { "type": "promise", "settings": { "icon": "✦", "title": "Fresh discoveries", "caption": "New picks every week" } } }, "block_order": ["shipping", "secure", "support", "weekly"], "settings": {} },
-    "categories": { "type": "snibzy-category-gallery", "blocks": { "home": { "type": "category", "settings": { "title": "Home & Kitchen", "image_url": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=85" } }, "tech": { "type": "category", "settings": { "title": "Smart Tech", "image_url": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=700&q=85" } }, "car": { "type": "category", "settings": { "title": "Car Essentials", "image_url": "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=700&q=85" } }, "pets": { "type": "category", "settings": { "title": "Pet Picks", "image_url": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=85" } }, "travel": { "type": "category", "settings": { "title": "Travel Gear", "image_url": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=700&q=85" } }, "beauty": { "type": "category", "settings": { "title": "Beauty & Care", "image_url": "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=700&q=85" } } }, "block_order": ["home", "tech", "car", "pets", "travel", "beauty"], "settings": {} },
-    "products": { "type": "snibzy-product-showcase", "settings": {} },
-    "editorial": { "type": "snibzy-editorial-banner", "settings": {} },
-    "solutions": { "type": "snibzy-solution-cards", "blocks": { "pets": { "type": "solution", "settings": { "title": "Pet hair, handled", "caption": "A fresher home starts here.", "image_url": "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format&fit=crop&w=700&q=85", "icon": "✦" } }, "kitchen": { "type": "solution", "settings": { "title": "Kitchen, made clever", "caption": "Little helpers for busy days.", "image_url": "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=700&q=85", "icon": "✳" } }, "travel": { "type": "solution", "settings": { "title": "Ready to roam", "caption": "Pack light. Go far.", "image_url": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=700&q=85", "icon": "↗" } } }, "block_order": ["pets", "kitchen", "travel"], "settings": {} },
-    "newsletter": { "type": "snibzy-newsletter-panel", "settings": { "heading": "A little good in your inbox.", "caption": "Get exclusive deals, new arrivals and everyday inspiration." } }
-  },
-  "order": ["hero", "trust", "categories", "products", "editorial", "solutions", "newsletter"]
+    "sections":  {
+                     "chrome":  {
+                                    "type":  "snibzy-home-chrome",
+                                    "blocks":  {
+                                                   "announcement_one":  {
+                                                                            "type":  "announcement",
+                                                                            "settings":  {
+                                                                                             "icon":  "local_shipping",
+                                                                                             "text":  "GOOD FINDS. BETTER EVERYDAY."
+                                                                                         }
+                                                                        },
+                                                   "announcement_two":  {
+                                                                            "type":  "announcement",
+                                                                            "settings":  {
+                                                                                             "icon":  "local_shipping",
+                                                                                             "text":  "FREE SHIPPING ON ALL ORDERS (USA)"
+                                                                                         }
+                                                                        },
+                                                   "announcement_three":  {
+                                                                              "type":  "announcement",
+                                                                              "settings":  {
+                                                                                               "icon":  "star",
+                                                                                               "text":  "SHOP SMART. LIVE BETTER."
+                                                                                           }
+                                                                          },
+                                                   "nav_home":  {
+                                                                    "type":  "nav",
+                                                                    "settings":  {
+                                                                                     "title":  "Home \u0026 Living"
+                                                                                 }
+                                                                },
+                                                   "nav_tech":  {
+                                                                    "type":  "nav",
+                                                                    "settings":  {
+                                                                                     "title":  "Tech"
+                                                                                 }
+                                                                },
+                                                   "nav_travel":  {
+                                                                      "type":  "nav",
+                                                                      "settings":  {
+                                                                                       "title":  "Travel"
+                                                                                   }
+                                                                  },
+                                                   "nav_pets":  {
+                                                                    "type":  "nav",
+                                                                    "settings":  {
+                                                                                     "title":  "Pets"
+                                                                                 }
+                                                                },
+                                                   "nav_beauty":  {
+                                                                      "type":  "nav",
+                                                                      "settings":  {
+                                                                                       "title":  "Beauty"
+                                                                                   }
+                                                                  }
+                                               },
+                                    "block_order":  [
+                                                        "announcement_one",
+                                                        "announcement_two",
+                                                        "announcement_three",
+                                                        "nav_home",
+                                                        "nav_tech",
+                                                        "nav_travel",
+                                                        "nav_pets",
+                                                        "nav_beauty"
+                                                    ],
+                                    "settings":  {
+
+                                                 }
+                                },
+                     "hero":  {
+                                  "type":  "snibzy-home-carousel",
+                                  "blocks":  {
+                                                 "slide_one":  {
+                                                                   "type":  "slide",
+                                                                   "settings":  {
+                                                                                    "badge":  "CURATED FOR YOU",
+                                                                                    "heading":  "Little upgrades.",
+                                                                                    "highlight":  "Big everyday wins.",
+                                                                                    "description":  "Clever finds for home, tech, travel, pets and daily life.",
+                                                                                    "background_url":  "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format\u0026fit=crop\u0026w=1800\u0026q=85"
+                                                                                }
+                                                               },
+                                                 "slide_two":  {
+                                                                   "type":  "slide",
+                                                                   "settings":  {
+                                                                                    "badge":  "SMART FINDS",
+                                                                                    "heading":  "Make room for better.",
+                                                                                    "highlight":  "Find your happy place.",
+                                                                                    "description":  "Bring more comfort, color and clever ideas to every corner of your home.",
+                                                                                    "background_url":  "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format\u0026fit=crop\u0026w=1800\u0026q=85"
+                                                                                }
+                                                               }
+                                             },
+                                  "block_order":  [
+                                                      "slide_one",
+                                                      "slide_two"
+                                                  ],
+                                  "settings":  {
+
+                                               }
+                              },
+                     "trust":  {
+                                   "type":  "snibzy-trust-strip",
+                                   "blocks":  {
+                                                  "shipping":  {
+                                                                   "type":  "promise",
+                                                                   "settings":  {
+                                                                                    "icon":  "verified_user",
+                                                                                    "title":  "Thoughtful finds",
+                                                                                    "caption":  "Picked for everyday"
+                                                                                }
+                                                               },
+                                                  "secure":  {
+                                                                 "type":  "promise",
+                                                                 "settings":  {
+                                                                                  "icon":  "lock",
+                                                                                  "title":  "Secure checkout",
+                                                                                  "caption":  "Shop with confidence"
+                                                                              }
+                                                             },
+                                                  "support":  {
+                                                                  "type":  "promise",
+                                                                  "settings":  {
+                                                                                   "icon":  "support_agent",
+                                                                                   "title":  "Easy support",
+                                                                                   "caption":  "Here when you need us"
+                                                                               }
+                                                              },
+                                                  "weekly":  {
+                                                                 "type":  "promise",
+                                                                 "settings":  {
+                                                                                  "icon":  "star",
+                                                                                  "title":  "Fresh discoveries",
+                                                                                  "caption":  "New picks every week"
+                                                                              }
+                                                             }
+                                              },
+                                   "block_order":  [
+                                                       "shipping",
+                                                       "secure",
+                                                       "support",
+                                                       "weekly"
+                                                   ],
+                                   "settings":  {
+
+                                                }
+                               },
+                     "categories":  {
+                                        "type":  "snibzy-category-gallery",
+                                        "blocks":  {
+                                                       "home":  {
+                                                                    "type":  "category",
+                                                                    "settings":  {
+                                                                                     "title":  "Home \u0026 Kitchen",
+                                                                                     "image_url":  "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format\u0026fit=crop\u0026w=700\u0026q=85"
+                                                                                 }
+                                                                },
+                                                       "tech":  {
+                                                                    "type":  "category",
+                                                                    "settings":  {
+                                                                                     "title":  "Smart Tech",
+                                                                                     "image_url":  "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format\u0026fit=crop\u0026w=700\u0026q=85"
+                                                                                 }
+                                                                },
+                                                       "car":  {
+                                                                   "type":  "category",
+                                                                   "settings":  {
+                                                                                    "title":  "Car Essentials",
+                                                                                    "image_url":  "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format\u0026fit=crop\u0026w=700\u0026q=85"
+                                                                                }
+                                                               },
+                                                       "pets":  {
+                                                                    "type":  "category",
+                                                                    "settings":  {
+                                                                                     "title":  "Pet Picks",
+                                                                                     "image_url":  "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format\u0026fit=crop\u0026w=700\u0026q=85"
+                                                                                 }
+                                                                },
+                                                       "travel":  {
+                                                                      "type":  "category",
+                                                                      "settings":  {
+                                                                                       "title":  "Travel Gear",
+                                                                                       "image_url":  "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format\u0026fit=crop\u0026w=700\u0026q=85"
+                                                                                   }
+                                                                  },
+                                                       "beauty":  {
+                                                                      "type":  "category",
+                                                                      "settings":  {
+                                                                                       "title":  "Beauty \u0026 Care",
+                                                                                       "image_url":  "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format\u0026fit=crop\u0026w=700\u0026q=85"
+                                                                                   }
+                                                                  }
+                                                   },
+                                        "block_order":  [
+                                                            "home",
+                                                            "tech",
+                                                            "car",
+                                                            "pets",
+                                                            "travel",
+                                                            "beauty"
+                                                        ],
+                                        "settings":  {
+
+                                                     }
+                                    },
+                     "products":  {
+                                      "type":  "snibzy-product-showcase",
+                                      "settings":  {
+
+                                                   }
+                                  },
+                     "editorial":  {
+                                       "type":  "snibzy-editorial-banner",
+                                       "settings":  {
+
+                                                    }
+                                   },
+                     "solutions":  {
+                                       "type":  "snibzy-solution-cards",
+                                       "blocks":  {
+                                                      "pets":  {
+                                                                   "type":  "solution",
+                                                                   "settings":  {
+                                                                                    "title":  "Pet hair, handled",
+                                                                                    "caption":  "A fresher home starts here.",
+                                                                                    "image_url":  "https://images.unsplash.com/photo-1552053831-71594a27632d?auto=format\u0026fit=crop\u0026w=700\u0026q=85",
+                                                                                    "icon":  "pets"
+                                                                                }
+                                                               },
+                                                      "kitchen":  {
+                                                                      "type":  "solution",
+                                                                      "settings":  {
+                                                                                       "title":  "Kitchen, made clever",
+                                                                                       "caption":  "Little helpers for busy days.",
+                                                                                       "image_url":  "https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format\u0026fit=crop\u0026w=700\u0026q=85",
+                                                                                       "icon":  "restaurant"
+                                                                                   }
+                                                                  },
+                                                      "travel":  {
+                                                                     "type":  "solution",
+                                                                     "settings":  {
+                                                                                      "title":  "Ready to roam",
+                                                                                      "caption":  "Pack light. Go far.",
+                                                                                      "image_url":  "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format\u0026fit=crop\u0026w=700\u0026q=85",
+                                                                                      "icon":  "luggage"
+                                                                                  }
+                                                                 }
+                                                  },
+                                       "block_order":  [
+                                                           "pets",
+                                                           "kitchen",
+                                                           "travel"
+                                                       ],
+                                       "settings":  {
+
+                                                    }
+                                   },
+                     "newsletter":  {
+                                        "type":  "snibzy-newsletter-panel",
+                                        "settings":  {
+                                                         "heading":  "A little good in your inbox.",
+                                                         "caption":  "Get exclusive deals, new arrivals and everyday inspiration."
+                                                     }
+                                    },
+                     "home_footer":  {
+                                         "type":  "snibzy-home-footer",
+                                         "settings":  {
+
+                                                      }
+                                     }
+                 },
+    "order":  [
+                  "chrome",
+                  "hero",
+                  "trust",
+                  "categories",
+                  "products",
+                  "editorial",
+                  "solutions",
+                  "newsletter",
+                  "home_footer"
+              ]
 }
