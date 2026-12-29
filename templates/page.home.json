@@ -265,7 +265,7 @@
             "kicker": "COZY SPACES",
             "title": "Home feels even better",
             "caption": "Shop home finds",
-            "image_url": "https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?auto=format&fit=crop&w=1000&q=85"
+            "image_url": "https://cooksmartpicks.com/wp-content/uploads/2026/11/viral-tiktok-kitchen-gadgets-uk-europe-1-fullstar-vegetable-chopper.webp"
           }
         },
         "tech": {
@@ -274,7 +274,7 @@
             "kicker": "CLEVER TECHNOLOGY",
             "title": "Bright ideas for daily life",
             "caption": "Shop smart tech",
-            "image_url": "https://images.unsplash.com/photo-1535223289827-42f1e9919769?auto=format&fit=crop&w=800&q=85"
+            "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85"
           }
         },
         "travel": {
@@ -283,7 +283,7 @@
             "kicker": "ON THE MOVE",
             "title": "Ready for anywhere",
             "caption": "Shop travel finds",
-            "image_url": "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=85"
+            "image_url": "https://img.hqfulfillment.com/uploads/images/20260630/8430384a6a5dd57336b63703d3e5c97d.png"
           }
         }
       },
@@ -320,12 +320,144 @@
             "badge": "BESTSELLER",
             "product_type": "Pet Supplies"
           }
+        },
+        "preview_prod_004": {
+          "type": "preview",
+          "settings": {
+            "tab": "Smart Tech",
+            "title": "Astronaut Galaxy Star Projector  Nebula Night Light with Remote, Tim",
+            "price": "$39.99",
+            "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85",
+            "fallback_asset": "snibzy-prod-004.jpeg"
+          }
+        },
+        "preview_prod_012": {
+          "type": "preview",
+          "settings": {
+            "tab": "Smart Tech",
+            "title": "Electric Air Duster Cordless Turbo Fan - Rechargeable Compressed Air",
+            "price": "$34.99",
+            "image_url": "https://m.media-amazon.com/images/I/715gJgPXp+L._AC_SL1500_.jpg",
+            "fallback_asset": "snibzy-prod-012.jpeg"
+          }
+        },
+        "preview_prod_026": {
+          "type": "preview",
+          "settings": {
+            "tab": "Smart Tech",
+            "title": "Mini Bluetooth Label Printer  Inkless Thermal Label Maker for Home, ",
+            "price": "$39.99",
+            "image_url": "https://www.dropified.com/wp-content/uploads/2026/12/dropified-finder-20261202-thermal-printer-200623.webp",
+            "fallback_asset": "snibzy-prod-026.jpeg"
+          }
+        },
+        "preview_prod_033": {
+          "type": "preview",
+          "settings": {
+            "tab": "Smart Tech",
+            "title": "Motion Sensor Cabinet Lights 3-Pack  Rechargeable Wireless LED Under",
+            "price": "$24.99",
+            "image_url": "https://ae-pic-a1.aliexpress-media.com/kf/S5e8848c772a94d8e8c6d256f05f5c30fU.png_640x640.png",
+            "fallback_asset": "snibzy-prod-033.jpeg"
+          }
+        },
+        "preview_prod_003": {
+          "type": "preview",
+          "settings": {
+            "tab": "Home & Kitchen",
+            "title": "4-in-1 Vegetable Chopper Dicer with Container - Slice, Dice & Spiral",
+            "price": "$29.99",
+            "image_url": "https://cooksmartpicks.com/wp-content/uploads/2026/11/viral-tiktok-kitchen-gadgets-uk-europe-1-fullstar-vegetable-chopper.webp",
+            "fallback_asset": "snibzy-prod-003.jpeg"
+          }
+        },
+        "preview_prod_038": {
+          "type": "preview",
+          "settings": {
+            "tab": "Home & Kitchen",
+            "title": "Cordless Handheld Vacuum Sealer with Reusable Bags - Keep Meal Prep ",
+            "price": "$27.99",
+            "image_url": "https://cooksmartpicks.com/wp-content/uploads/2026/11/viral-tiktok-kitchen-gadgets-uk-europe-4-cordless-handheld-vacuum-sealer.webp",
+            "fallback_asset": "snibzy-prod-038.jpeg"
+          }
+        },
+        "preview_prod_055": {
+          "type": "preview",
+          "settings": {
+            "tab": "Home & Kitchen",
+            "title": "Automatic Pan Stirrer Rechargeable - Hands-Free Self Stirring for So",
+            "price": "$29.99",
+            "image_url": "https://images.uncommongoods.com/images/items/49100/49101_1_640px.jpg",
+            "fallback_asset": "snibzy-prod-055.jpeg"
+          }
+        },
+        "preview_prod_066": {
+          "type": "preview",
+          "settings": {
+            "tab": "Home & Kitchen",
+            "title": "2-in-1 Meat Tenderizer & Marinade Injector - 30 Stainless Needles, 9",
+            "price": "$34.99",
+            "image_url": "https://flilive.com/cdn/shop/files/102529694036918273.webp?v=1797066422&width=500",
+            "fallback_asset": "snibzy-prod-066.jpeg"
+          }
+        },
+        "preview_prod_006": {
+          "type": "preview",
+          "settings": {
+            "tab": "Pet Picks",
+            "title": "Interactive Slow Feeder Dog Bowl with Rolling Ball  Anti-Gulp Puzzle",
+            "price": "$19.99",
+            "image_url": "https://rapidtok.com/product-image/1732025694346645984",
+            "fallback_asset": "snibzy-prod-006.jpeg"
+          }
+        },
+        "preview_prod_008": {
+          "type": "preview",
+          "settings": {
+            "tab": "Pet Picks",
+            "title": "Reusable Electrostatic Pet Hair Remover Glove 2-Pack  Lifts Dog & Ca",
+            "price": "$19.99",
+            "image_url": "https://m.media-amazon.com/images/I/81j4aITGXnL._AC_SL1500_.jpg",
+            "fallback_asset": "snibzy-prod-008.jpeg"
+          }
+        },
+        "preview_prod_010": {
+          "type": "preview",
+          "settings": {
+            "tab": "Pet Picks",
+            "title": "Reusable Pet Hair Remover Roller for Couch, Carpet and Car Seats - N",
+            "price": "$19.99",
+            "image_url": "https://m.media-amazon.com/images/I/413sBkqs+HL.jpg",
+            "fallback_asset": "snibzy-prod-010.jpeg"
+          }
+        },
+        "preview_prod_018": {
+          "type": "preview",
+          "settings": {
+            "tab": "Pet Picks",
+            "title": "Rechargeable Flapping Bird Cat Toy  Touch-Activated Interactive Chir",
+            "price": "$24.99",
+            "image_url": "https://cdn.shopify.com/s/files/1/0642/7200/7239/files/Hdfc6c0ea3a324978a2e5722254f5b9a9j.png",
+            "fallback_asset": "snibzy-prod-018.jpeg"
+          }
         }
       },
       "block_order": [
         "trending",
         "home",
-        "gifts"
+        "gifts",
+        "preview_prod_004",
+        "preview_prod_012",
+        "preview_prod_026",
+        "preview_prod_033",
+        "preview_prod_003",
+        "preview_prod_038",
+        "preview_prod_055",
+        "preview_prod_066",
+        "preview_prod_006",
+        "preview_prod_008",
+        "preview_prod_010",
+        "preview_prod_018"
       ],
       "settings": {
         "heading": "Shop the clever finds.",
@@ -334,11 +466,80 @@
     },
     "featured_find": {
       "type": "snibzy-featured-find",
-      "settings": {}
+      "settings": {
+        "heading": "Astronaut Galaxy Star Projector",
+        "description": "Bring colorful nebula light into a cozy evening. A small upgrade with a big sense of wonder.",
+        "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85",
+        "fallback_price": "$39.99"
+      }
     },
     "deals": {
       "type": "snibzy-deal-rail",
-      "settings": {}
+      "settings": {},
+      "blocks": {
+        "preview_prod_001": {
+          "type": "preview",
+          "settings": {
+            "title": "Cordless Car Vacuum Cleaner  Powerful Handheld Mini Vacuum for Ca",
+            "price": "$34.99",
+            "image_url": "https://www.dropified.com/wp-content/uploads/2026/12/dropified-finder-20261202-car-vacuum.webp",
+            "fallback_asset": "snibzy-prod-001.jpeg"
+          }
+        },
+        "preview_prod_002": {
+          "type": "preview",
+          "settings": {
+            "title": "Compression Packing Cubes 6-Piece Set - Space-Saving Travel Organ",
+            "price": "$29.99",
+            "image_url": "https://img.hqfulfillment.com/uploads/images/20260630/8430384a6a5dd57336b63703d3e5c97d.png",
+            "fallback_asset": "snibzy-prod-002.jpeg"
+          }
+        },
+        "preview_prod_003": {
+          "type": "preview",
+          "settings": {
+            "title": "4-in-1 Vegetable Chopper Dicer with Container - Slice, Dice & Spi",
+            "price": "$29.99",
+            "image_url": "https://cooksmartpicks.com/wp-content/uploads/2026/11/viral-tiktok-kitchen-gadgets-uk-europe-1-fullstar-vegetable-chopper.webp",
+            "fallback_asset": "snibzy-prod-003.jpeg"
+          }
+        },
+        "preview_prod_004": {
+          "type": "preview",
+          "settings": {
+            "title": "Astronaut Galaxy Star Projector  Nebula Night Light with Remote, ",
+            "price": "$39.99",
+            "image_url": "https://images.unsplash.com/photo-1506703719100-a0f3a48c0f86?auto=format&fit=crop&w=1000&q=85",
+            "fallback_asset": "snibzy-prod-004.jpeg"
+          }
+        },
+        "preview_prod_005": {
+          "type": "preview",
+          "settings": {
+            "title": "Portable Tire Inflator Air Compressor  Cordless 150 PSI Pump with",
+            "price": "$49.99",
+            "image_url": "https://www.dropified.com/wp-content/uploads/2026/11/dropified-product-us-tire-inflator.webp",
+            "fallback_asset": "snibzy-prod-005.jpeg"
+          }
+        },
+        "preview_prod_006": {
+          "type": "preview",
+          "settings": {
+            "title": "Interactive Slow Feeder Dog Bowl with Rolling Ball  Anti-Gulp Puz",
+            "price": "$19.99",
+            "image_url": "https://rapidtok.com/product-image/1732025694346645984",
+            "fallback_asset": "snibzy-prod-006.jpeg"
+          }
+        }
+      },
+      "block_order": [
+        "preview_prod_001",
+        "preview_prod_002",
+        "preview_prod_003",
+        "preview_prod_004",
+        "preview_prod_005",
+        "preview_prod_006"
+      ]
     }
   },
   "order": [
