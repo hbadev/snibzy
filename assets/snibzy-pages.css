@@ -36,3 +36,7 @@ body .sn-reviews-s__grid.sn-slider__track{display:flex;overflow-x:auto;gap:0}bod
 @media(max-width:480px){body .sn-cat-s__grid.sn-slider__track>*{flex-basis:43%}body .sn-related-s__grid.sn-slider__track>*{flex-basis:65%}}
 @media(max-width:760px){body .sn-mosaic__grid{grid-template-columns:repeat(2,minmax(0,1fr))}body .sn-solutions-s__grid{grid-template-columns:1fr}body .sn-tabs__card img{min-height:130px}}
 @media(prefers-reduced-motion:reduce){.sn-slider__track{scroll-behavior:auto!important}.sn-slider__nav{transition:none!important}html.snibzy-reveal-ready [data-sn-motion]{opacity:1!important;transform:none!important;transition:none!important}}
+
+/* Homepage sections share the collection-page canvas: capped width with page margins, not full-bleed. */
+body .sn-chrome,body .sn-hcarousel,body .sn-trust-s,body .sn-cat-s,body .sn-editorial,body .sn-solutions-s,body .sn-news-s,body .sn-home-footer,body .sn-mosaic,body .sn-tabs,body .sn-find,body .sn-deals,body .sn-popular{max-width:1600px;margin-left:auto;margin-right:auto}
+body .sn-trust-s,body .sn-cat-s,body .sn-editorial,body .sn-solutions-s,body .sn-news-s{padding-inline:clamp(14px,2vw,30px)}
