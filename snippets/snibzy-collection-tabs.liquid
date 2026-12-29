@@ -1,0 +1,106 @@
+<style>
+.sn-ctabs{margin:34px auto 10px;color:#171719}
+.sn-ctabs__head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin:0 3px 14px;flex-wrap:wrap}
+.sn-ctabs h2{font-size:clamp(25px,3vw,36px);letter-spacing:-.045em;line-height:1.05;margin:0}
+.sn-ctabs__tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px;scrollbar-width:none}
+.sn-ctabs__tabs::-webkit-scrollbar{display:none}
+.sn-ctabs__tab{flex:0 0 auto;border:1px solid #e8d8d0;background:#fff;color:#333;border-radius:22px;padding:9px 16px;font-size:12px;font-weight:800;cursor:pointer;transition:all .25s}
+.sn-ctabs__tab:hover{border-color:#e50914;color:#e50914;transform:translateY(-1px)}
+.sn-ctabs__tab.is-active{background:#e50914;border-color:#e50914;color:#fff;box-shadow:0 8px 18px #e5091433}
+.sn-ctabs__panel{display:none}
+.sn-ctabs__panel.is-active{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;animation:sn-ctabs-in .55s ease both}
+@keyframes sn-ctabs-in{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+.sn-ctabs__card{background:#fff;border:1px solid #f0e2da;border-radius:18px;overflow:hidden;display:flex;flex-direction:column;transition:transform .3s,box-shadow .3s}
+.sn-ctabs__card:hover{transform:translateY(-5px);box-shadow:0 18px 36px #3a24181f}
+.sn-ctabs__media{position:relative;aspect-ratio:1/1;overflow:hidden;background:#fff8f4}
+.sn-ctabs__media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;padding:10px;opacity:0;transition:opacity .6s,transform .8s}
+.sn-ctabs__media img.is-on{opacity:1}
+.sn-ctabs__card:hover .sn-ctabs__media img.is-on{transform:scale(1.06)}
+.sn-ctabs__badge{position:absolute;z-index:2;left:10px;top:10px;background:#e50914;color:#fff;font-size:10px;font-weight:900;letter-spacing:.04em;padding:5px 9px;border-radius:14px}
+.sn-ctabs__body{padding:12px 14px 14px;display:flex;flex-direction:column;gap:6px;flex:1}
+.sn-ctabs__title{font-size:13px;font-weight:750;line-height:1.3;color:#171719;text-decoration:none;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;min-height:34px}
+.sn-ctabs__title:hover{color:#e50914}
+.sn-ctabs__stars{color:#ff9e00;font-size:13px;letter-spacing:1px}
+.sn-ctabs__price{font-size:17px;font-weight:900}
+.sn-ctabs__actions{display:flex;gap:8px;margin-top:auto}
+.sn-ctabs__actions form{flex:1;display:flex}
+.sn-ctabs__btn{flex:1;border-radius:24px;padding:11px 8px;font-size:12px;font-weight:850;cursor:pointer;text-align:center;transition:all .25s}
+.sn-ctabs__btn--cart{background:#fff;border:1.5px solid #171719;color:#171719}
+.sn-ctabs__btn--cart:hover{background:#171719;color:#fff}
+.sn-ctabs__btn--buy{background:#e50914;border:1.5px solid #e50914;color:#fff}
+.sn-ctabs__btn--buy:hover{background:#bd0009}
+.sn-ctabs__btn[disabled]{opacity:.55;cursor:default}
+@media(max-width:1000px){.sn-ctabs__panel.is-active{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.sn-ctabs__panel.is-active{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}}
+</style>
+{% assign sn_tab_handles = 'home-kitchen,smart-gadgets-tech,pet-supplies,car-accessories,outdoor-travel,beauty-personal-care,cleaning-organization,eco-friendly-everyday,fitness-wellness,baby-kids' | split: ',' %}
+<section class="sn-ctabs" data-sn-ctabs aria-label="Shop by collection">
+  <div class="sn-ctabs__head"><h2>Shop the clever finds.</h2></div>
+  <div class="sn-ctabs__tabs" role="tablist">
+    {% for handle in sn_tab_handles %}
+      {% assign sn_col = collections[handle] %}
+      {% if sn_col != blank and sn_col.products_count > 0 %}
+        <button type="button" role="tab" class="sn-ctabs__tab{% if forloop.first %} is-active{% endif %}" data-sn-tab="{{ handle }}">{{ sn_col.title }}</button>
+      {% endif %}
+    {% endfor %}
+  </div>
+  {% for handle in sn_tab_handles %}
+    {% assign sn_col = collections[handle] %}
+    {% if sn_col != blank and sn_col.products_count > 0 %}
+      <div class="sn-ctabs__panel{% if forloop.first %} is-active{% endif %}" data-sn-panel="{{ handle }}">
+        {% for product in sn_col.products limit: 8 %}
+          <article class="sn-ctabs__card">
+            <a class="sn-ctabs__media" href="{{ product.url }}" data-sn-hover-slide aria-label="{{ product.title | escape }}">
+              <span class="sn-ctabs__badge">GOOD FIND</span>
+              {% for image in product.images limit: 4 %}
+                <img src="{{ image | image_url: width: 800 }}" alt="{{ image.alt | default: product.title | escape }}" loading="lazy" class="{% if forloop.first %}is-on{% endif %}">
+              {% endfor %}
+            </a>
+            <div class="sn-ctabs__body">
+              <a class="sn-ctabs__title" href="{{ product.url }}">{{ product.title }}</a>
+              <div class="sn-ctabs__stars">★★★★★</div>
+              <div class="sn-ctabs__price">{{ product.price | money }}</div>
+              <div class="sn-ctabs__actions">
+                {% form 'product', product %}
+                  <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+                  <input type="hidden" name="quantity" value="1">
+                  <button type="button" class="sn-ctabs__btn sn-ctabs__btn--cart" data-sn-add-cart {% unless product.available %}disabled{% endunless %}>{% if product.available %}Add to cart{% else %}Sold out{% endif %}</button>
+                {% endform %}
+                {% form 'product', product %}
+                  <input type="hidden" name="id" value="{{ product.selected_or_first_available_variant.id }}">
+                  <input type="hidden" name="quantity" value="1">
+                  <button type="submit" class="sn-ctabs__btn sn-ctabs__btn--buy" data-sn-buy-now data-cart-add-url="{{ routes.cart_add_url }}.js" {% unless product.available %}disabled{% endunless %}>{% if product.available %}Buy now{% else %}Sold out{% endif %}</button>
+                {% endform %}
+              </div>
+            </div>
+          </article>
+        {% endfor %}
+      </div>
+    {% endif %}
+  {% endfor %}
+</section>
+<script>
+(function(){
+  document.querySelectorAll('[data-sn-ctabs]').forEach(function(root){
+    var tabs=root.querySelectorAll('[data-sn-tab]'),panels=root.querySelectorAll('[data-sn-panel]');
+    tabs.forEach(function(tab){
+      tab.addEventListener('click',function(){
+        tabs.forEach(function(t){t.classList.toggle('is-active',t===tab)});
+        panels.forEach(function(p){p.classList.toggle('is-active',p.dataset.snPanel===tab.dataset.snTab)});
+      });
+    });
+    root.querySelectorAll('[data-sn-hover-slide]').forEach(function(media){
+      var imgs=media.querySelectorAll('img'),i=0,timer;
+      if(imgs.length<2)return;
+      media.addEventListener('mouseenter',function(){
+        timer=setInterval(function(){
+          imgs[i].classList.remove('is-on');i=(i+1)%imgs.length;imgs[i].classList.add('is-on');
+        },900);
+      });
+      media.addEventListener('mouseleave',function(){
+        clearInterval(timer);imgs.forEach(function(im,j){im.classList.toggle('is-on',j===0)});i=0;
+      });
+    });
+  });
+})();
+</script>
