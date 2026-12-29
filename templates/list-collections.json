@@ -1,12 +1,3 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
     "collection_list_Wfgh3m": {
@@ -160,9 +151,87 @@
         "padding-block-start": 48,
         "padding-block-end": 48
       }
+    },
+    "chrome": {
+      "type": "snibzy-home-chrome",
+      "blocks": {
+        "announcement_one": {
+          "type": "announcement",
+          "settings": {
+            "icon": "local_shipping",
+            "text": "GOOD FINDS. BETTER EVERYDAY."
+          }
+        },
+        "announcement_two": {
+          "type": "announcement",
+          "settings": {
+            "icon": "local_shipping",
+            "text": "FREE SHIPPING ON ALL ORDERS (USA)"
+          }
+        },
+        "announcement_three": {
+          "type": "announcement",
+          "settings": {
+            "icon": "star",
+            "text": "SHOP SMART. LIVE BETTER."
+          }
+        },
+        "nav_home": {
+          "type": "nav",
+          "settings": {
+            "title": "Home & Living",
+            "collection_handle": "home-kitchen"
+          }
+        },
+        "nav_tech": {
+          "type": "nav",
+          "settings": {
+            "title": "Tech",
+            "collection_handle": "smart-gadgets-tech"
+          }
+        },
+        "nav_travel": {
+          "type": "nav",
+          "settings": {
+            "title": "Travel",
+            "collection_handle": "outdoor-travel"
+          }
+        },
+        "nav_pets": {
+          "type": "nav",
+          "settings": {
+            "title": "Pets",
+            "collection_handle": "pet-supplies"
+          }
+        },
+        "nav_beauty": {
+          "type": "nav",
+          "settings": {
+            "title": "Beauty",
+            "collection_handle": "beauty-personal-care"
+          }
+        }
+      },
+      "block_order": [
+        "announcement_one",
+        "announcement_two",
+        "announcement_three",
+        "nav_home",
+        "nav_tech",
+        "nav_travel",
+        "nav_pets",
+        "nav_beauty"
+      ],
+      "settings": {}
+    },
+    "home_footer": {
+      "type": "snibzy-home-footer",
+      "settings": {}
     }
   },
   "order": [
-    "collection_list_Wfgh3m"
+    "chrome",
+    "collection_list_Wfgh3m",
+    "home_footer"
   ]
 }
