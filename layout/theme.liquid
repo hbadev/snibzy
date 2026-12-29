@@ -19,6 +19,10 @@
 
     {%- render 'meta-tags' -%}
     {%- render 'stylesheets' -%}
+    {% if template.name == 'page' and page.template_suffix == 'home' or template.name == 'page' and page.template_suffix == 'productpage' %}
+      {{ 'snibzy-pages.css' | asset_url | stylesheet_tag }}
+      <script src="{{ 'snibzy-pages.js' | asset_url }}" defer></script>
+    {% endif %}
     {%- render 'card-hover-effect-styles' -%}
     {%- render 'scripts' -%}
     {%- render 'theme-styles-variables' -%}
