@@ -89,3 +89,13 @@ body .sn-cat-s__grid img{object-fit:contain!important;background:#fff8f4}
   body .sn-hcarousel__caption{display:none!important}
   body .sn-hcarousel__arrow{width:30px!important;height:30px!important}
 }
+
+/* Mobile hero v3: stacked copy then image, no overlap. */
+@media(max-width:760px){
+  body .sn-hcarousel__slide.is-active{display:flex!important;flex-direction:column!important;align-items:stretch!important;min-height:0!important}
+  body .sn-hcarousel__copy{order:1!important;padding:20px 22px 16px!important;max-width:100%!important}
+  body .sn-hcarousel__photo{order:2!important;position:relative!important;inset:auto!important;height:200px!important;flex:0 0 auto!important}
+  body .sn-hcarousel__photo img{object-fit:cover!important;object-position:50% 62%!important}
+  body .sn-hcarousel__photo:after{background:linear-gradient(180deg,var(--sn-fade) 0%,transparent 22%)!important}
+  body .sn-hcarousel__actions{margin-top:2px!important}
+}
