@@ -99,3 +99,20 @@ body .sn-cat-s__grid img{object-fit:contain!important;background:#fff8f4}
   body .sn-hcarousel__photo:after{background:linear-gradient(180deg,var(--sn-fade) 0%,transparent 22%)!important}
   body .sn-hcarousel__actions{margin-top:2px!important}
 }
+
+/* Mobile cards compact. */
+@media(max-width:760px){
+  body .sn-ctabs__panel.is-active{gap:10px!important}
+  body .sn-ctabs__media{aspect-ratio:1.18/1!important}
+  body .sn-ctabs__media img{padding:6px!important}
+  body .sn-ctabs__badge{left:7px!important;top:7px!important;font-size:8px!important;padding:4px 7px!important}
+  body .sn-ctabs__body{padding:9px 10px 10px!important;gap:4px!important}
+  body .sn-ctabs__title{font-size:12px!important;min-height:31px!important}
+  body .sn-ctabs__stars{font-size:11px!important}
+  body .sn-ctabs__price{font-size:15px!important}
+  body .sn-ctabs__btn{min-height:36px!important;font-size:10px!important}
+  body .sn-ctabs h2{font-size:26px!important}
+  body .sn-ctabs__tab{padding:8px 13px!important;font-size:11px!important}
+  body .sn-popular__image img{aspect-ratio:1.18!important}
+  body .sn-deals__card img{aspect-ratio:1.18!important}
+}
