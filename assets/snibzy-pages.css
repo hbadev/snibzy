@@ -76,3 +76,16 @@ body .sn-cat-s__grid img{object-fit:contain!important;background:#fff8f4}
   body .sn-chrome__nav{overflow-x:auto!important;scrollbar-width:none}
   body .sn-chrome__nav::-webkit-scrollbar{display:none}
 }
+
+/* Mobile hero v2: genuinely compact. */
+@media(max-width:760px){
+  body .sn-hcarousel__slide{min-height:420px!important}
+  body .sn-hcarousel__copy{padding:20px 40px 128px!important}
+  body .sn-hcarousel h1{font-size:29px!important;line-height:1.02!important}
+  body .sn-hcarousel p{font-size:13px!important;line-height:1.35!important}
+  body .sn-hcarousel__eyebrow{font-size:10px!important;padding:6px 11px!important}
+  body .sn-hcarousel__actions{flex-wrap:nowrap!important;gap:8px!important}
+  body .sn-hcarousel__actions a{min-height:38px!important;padding:9px 13px!important;font-size:11px!important;white-space:nowrap!important}
+  body .sn-hcarousel__caption{display:none!important}
+  body .sn-hcarousel__arrow{width:30px!important;height:30px!important}
+}
